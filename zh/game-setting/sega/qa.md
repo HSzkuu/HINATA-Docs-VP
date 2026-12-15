@@ -1,5 +1,13 @@
 # 常见问题（SEGA）
 
+## Q: 在 SDHD 2.55（CHUNITHM Mate Plus）下兼容卡无法使用，或无法扫描 Amusement IC？
+**A:**  
+由于 SEGA 在 **SDHD 2.55（CHUNITHM Mate Plus）** 下对 `amdaemon` 进行了较大改动，会出现以下问题：
+
+- **非 `0` 或 `3` 开头的兼容卡被游戏拒绝**：在 SDHD 2.55 下，游戏本地会拒绝掉卡号不以 `0` 或 `3` 开头的兼容卡（即卡号开头为 `1`、`2`、`4`、`5`、`6`、`7`、`8`、`9` 的非官方卡片都无法使用）。如果你有这些卡片，可以尝试使用 [HINATA Go 写入卡片](/go/features/write-card) 将卡片的卡号修改为以 `0` 开头。
+- **读卡模式与 `0008` 卡号问题**：使用 SDHD 2.55 的玩家请先使用 **串口模式**（[HINATA Client 配置](hinata-client/index.md) 或 [手动配置串口](manual/serial/index.md)），使用 **HINATA IO（AimeIO）** 可能会出现无法扫描 `Amusement IC` 的情况；但使用串口模式可能会导致部分服务器出现 `Amusement IC` 的卡号被扫描为 `0008` 开头的情况。
+- **后续版本与服务端进展**：在可预见的将来，**SDEZ** 与 **SDDT** 应该也会同步以上改动。目前正在与部分主流服务器协商解决方案，以确保以后不管使用任何读卡模式，都可以让这些服务器无需连接 SEGA 官方 AimeDB 也可以返回正确的 `Amusement IC` 卡号。
+
 ## Q: 为什么我在使用读卡器之前游戏能联网，但使用后就无法联网？
 **A:**  
 在关闭 Segatools 的模拟读卡器（Aime hook）后，如果游戏未能检测到真实读卡器，游戏会直接判定为异常并断网。  
@@ -19,7 +27,7 @@
 
 解决方案：
 - 更换服务器  
-- 或改用 **新版 AimeIO 连接方式**
+- 或改用 **新版 AimeIO 连接方式**（注意：**SDHD 2.55（CHUNITHM Mate Plus）** 玩家请暂先保留在串口模式，因为 HINATA IO（AimeIO）可能会无法扫描 `Amusement IC`，详见上方 [SDHD 2.55 常见问题](#q-在-sdhd-2-55-chunithm-mate-plus-下兼容卡无法使用-或无法扫描-amusement-ic)）
 
 ## Q: 读卡器功能太少 / 有 Bug 怎么办？
 **A:**  

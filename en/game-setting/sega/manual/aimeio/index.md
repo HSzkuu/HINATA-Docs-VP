@@ -27,6 +27,9 @@ The following behaviors are limited by Segatools and cannot be implemented corre
   If errors occur when swiping FeliCa cards that are **not** `Amusement IC`, such as `Hime`:
   * Replace Segatools
   * Or switch to the **serial protocol**
+* In **SDHD 2.55 (CHUNITHM Mate Plus)** (and expected future **SDEZ / SDDT** updates), major SEGA changes to `amdaemon` may prevent HINATA IO (AimeIO) from scanning `Amusement IC` cards:
+  * Switch to the [**serial protocol**](../serial/index.md) for now
+  * See [SEGA FAQ](../../qa.md) for full details (including the `0` / `3` compatible card prefix restriction and server-side coordination progress)
 :::
 
 ## Game Configuration

@@ -5,7 +5,7 @@
 - [Official SEGA Serial Protocol](serial/index.md)
 - [AimeIO (Based on Segatools)](aimeio/index.md)
 
-Both methods have their pros and cons. If you have no special requirements, please choose `AimeIO mode`.
+Both methods have their pros and cons. If you have no special requirements, please choose `AimeIO mode`; **SDHD 2.55 (CHUNITHM Mate Plus) players should choose the serial protocol for now.**
 
 Before starting the configuration, please make sure you have prepared a **game environment that can run normally with network connectivity**.
 
@@ -22,7 +22,7 @@ However, please be aware of the following issues:
 - If the card reader fails to communicate successfully with the game for any reason, the game will directly disconnect from the network.
 - Many private servers are not connected to the official SEGA AimeDB. When scanning `Amusement IC` cards using the serial protocol, you might get an incorrect card number (usually starting with `0008`).
 
-If you need to get the **completely correct card number** when scanning `Amusement IC` cards, please switch to the **AimeIO** method and ensure that the **card reader firmware version is ≥ 2025040400**.
+If you need to get the **completely correct card number** when scanning `Amusement IC` cards, please switch to the **AimeIO** method and ensure that the **card reader firmware version is ≥ 2025040400** (**SDHD 2.55 (CHUNITHM Mate Plus)** players should stay on the serial protocol for now — see below and [SEGA FAQ](../qa.md)).
 :::
 
 ### AimeIO (Based on Segatools)
@@ -46,6 +46,7 @@ However, due to the inherent limitations of Segatools, the following behaviors c
   - The card number is a **20-digit number starting with 3**.
   - The back of the card is in English, Korean, or Chinese.
 - Some Segatools have incomplete support or implementation issues for all [FeliCa](https://en.wikipedia.org/wiki/FeliCa) cards, including `Amusement IC`.
+- In **SDHD 2.55 (CHUNITHM Mate Plus)** — and expected future **SDEZ / SDDT** updates — major SEGA changes to `amdaemon` may cause HINATA IO (AimeIO) to fail to scan `Amusement IC` cards. Players on those versions should switch to the **Official SEGA Serial Protocol** for now; see [SEGA FAQ](../qa.md) for compatible card prefix requirements (`0` or `3` only) and server-side coordination progress.
 
 If various abnormal card reading issues occur in the game when swiping FeliCa cards like `Amusement IC`, `Hime`, etc., it is recommended to use a different set of Segatools or simply switch to the **Official SEGA Serial Protocol** for connection.
 :::

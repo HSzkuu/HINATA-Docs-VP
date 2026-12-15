@@ -25,6 +25,9 @@
   若刷 `Hime` 等 **非** `Amusement IC` 的 Felica 卡片时出现异常：
   - 请更换 Segatools  
   - 或改用 **串口协议**
+- **SDHD 2.55（CHUNITHM Mate Plus）**（以及预计后续更新的 **SDEZ / SDDT**）中，SEGA 对 `amdaemon` 进行了较大改动，使用 HINATA IO（AimeIO）可能会无法扫描 `Amusement IC` 卡片：
+  - 请暂先改用 [**串口协议**](../serial/index.md) 连接游戏
+  - 完整说明（含仅支持 `0` 或 `3` 开头兼容卡的限制及服务端进展）请参阅 [SEGA 常见问题](../../qa.md)
 :::
 
 ## 游戏配置

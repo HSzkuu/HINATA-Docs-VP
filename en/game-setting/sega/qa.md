@@ -1,6 +1,15 @@
 # Frequently Asked Questions (SEGA)
 ---
 
+**Q: Compatible cards are rejected or Amusement IC cards cannot be scanned in SDHD 2.55 (CHUNITHM Mate Plus)?**  
+**A:** Because SEGA made major changes to `amdaemon` in **SDHD 2.55 (CHUNITHM Mate Plus)**, the following issues occur:
+
+- **Compatible cards not starting with `0` or `3` are rejected**: Under SDHD 2.55, the game locally rejects compatible cards whose card number does not start with `0` or `3` (meaning unofficial cards starting with `1`, `2`, `4`, `5`, `6`, `7`, `8`, or `9` cannot be used). If you have such cards, you can try using [HINATA Go - Write to Card](/en/go/features/write-card) to rewrite the card number so that it starts with `0`.
+- **Reading mode & `0008` prefix issue**: SDHD 2.55 players should use **Serial mode** for now ([HINATA Client](hinata-client/index.md) or [Manual Serial Configuration](manual/serial/index.md)). Using **HINATA IO (AimeIO)** may fail to scan `Amusement IC` cards; however, using Serial mode may cause some servers to scan `Amusement IC` card numbers as starting with `0008`.
+- **Future versions & server coordination**: In the foreseeable future, **SDEZ** and **SDDT** are also expected to adopt the same changes. Solutions are currently being coordinated with several major servers so that in the future, regardless of the card reading mode used, those servers can return the correct `Amusement IC` card number without needing to connect to SEGA's official AimeDB.
+
+---
+
 **Q: Why was my game able to connect to the network before using the card reader, but can't connect after using it?**  
 **A:** After disabling the simulated card reader in Segatools, the game will directly disconnect from the network if it does not detect a card reader. So please check if the card reader's connection and configuration are correct.
 
@@ -13,6 +22,8 @@
 
 **Q: The card number swiped from the official card in the game (starting with 0008) is different from the one printed on the back.**  
 **A:** If you use the official protocol, the card number you get when swiping an `Amusement IC` card will depend on the server. If the AimeDB server is implemented correctly, it will work (Rin server, official AimeDB). The solution is to change the server, or use the **new AimeIO**.
+
+*(Note: **SDHD 2.55 (CHUNITHM Mate Plus)** players should stay on Serial mode for now, as HINATA IO (AimeIO) may fail to scan `Amusement IC` cards — see the SDHD 2.55 FAQ entry at the top of this page.)*
 
 ---
 
