@@ -16,5 +16,5 @@
 
 ## 其他页面
 - [串口方式连接游戏](manual/serial/index.md)
-- [AimeIO 方式连接游戏](manual/aimeio/index.md)
+- [在 segatools 上使用 HINATA IO](/io/segatools)
 - [KONAMI 游戏设置](../konami/index.md)

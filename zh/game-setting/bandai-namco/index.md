@@ -2,7 +2,7 @@
 
 ::: tip
 - 几乎所有 Bandai Namco 游戏都可以使用 **Bandai Namco 读卡器原生协议**
-- **太鼓之达人** 同时支持 **Bandai Namco 读卡器原生协议** 与 **HINATA 插件（hinata.dll）**
+- **太鼓之达人** 同时支持 **Bandai Namco 读卡器原生协议** 与 **HINATA IO（`hinata.dll`）**
 :::
 
 ## Bandai Namco 原生协议（以《太鼓之达人》为例）
@@ -21,18 +21,18 @@
 
 3. 启动游戏即可。
 
-## HINATA 插件（太鼓之达人）
+## HINATA IO（太鼓之达人）
 
-使用 TaikoArcadeLoader（TAL）加载 `hinata.dll`，通过 HINATA 读卡器读取真实 Access Code，也可以使用远程刷卡。此方式不需要设置 COM 端口，也不需要启用读卡器的 CardIO 功能。
+使用 TaikoArcadeLoader（TAL）加载 [HINATA IO](/io/)（`hinata.dll`），通过 HINATA 读卡器读取真实 Access Code，也可以使用[无线刷卡](/io/remote)。此方式不需要设置 COM 端口，也不需要启用读卡器的 CardIO 功能。
 
 ::: warning
 
-* 此插件配置**仅适用于使用 TAL 的《太鼓之达人》**，请使用支持读卡器插件接口的 TAL 版本，并将 HINATA 固件更新到最新版。
+* 此方式**仅适用于使用 TAL 的《太鼓之达人》**，请使用支持读卡器插件接口的 TAL 版本，并将 HINATA 固件更新到最新版。
 * 支持读取 Aime、Amusement IC 及受支持的 Banapass 兼容卡的真实 Access Code；普通 FeliCa 卡（非 Amusement IC）不能通过此接口刷卡。
 * 旧版 `cardio.dll` 使用 UID 派生卡号，`hinata.dll` 使用真实 Access Code。更换后卡号可能不同，**不会自动迁移旧卡号对应的游戏存档**，请先确认服务器侧的账号绑定方式。
 :::
 
-### 1. 放置插件
+### 1. 放置 hinata.dll
 
 下载最新版 **64 位** `hinata.dll`：
 
@@ -66,9 +66,9 @@ brightness=255
 autoUpdate=1
 ```
 
-请从 `Taiko.exe` 所在目录启动游戏；插件按启动时的工作目录查找配置。`hinata.ini` 优先于 `SEGATOOLS_CONFIG_PATH` 环境变量指定的文件和 `segatools.ini`。配置兼容 `[aimeio]` 条目，但同名配置以 `[hinata]` 为准；无需添加 `path=hinata.dll`。
+请从 `Taiko.exe` 所在目录启动游戏；HINATA IO 按启动时的工作目录查找配置。`hinata.ini` 优先于 `SEGATOOLS_CONFIG_PATH` 环境变量指定的文件和 `segatools.ini`。配置兼容 `[aimeio]` 条目，但同名配置以 `[hinata]` 为准；无需添加 `path=hinata.dll`。
 
-#### 可选：远程刷卡
+#### 可选：无线刷卡
 
 在 `hinata.ini` 的同一 `[hinata]` 条目下添加：
 
@@ -77,8 +77,8 @@ autoUpdate=1
 serverUrl=wss://aime-ws.neri.moe/REPLACEME
 ```
 
-通过 [AimeIO Sender](https://aime-portal.neri.moe/) 连接同一房间并发送 20 位 Access Code，或使用 [HINATA Go](/go/) 发送卡片。需要加密远程通道时，可在 `[hinata]` 下添加 `remotePassword=你的密码`，发送端也必须使用相同密码。不使用远程刷卡时无需添加这些配置。
+通过 [AimeIO Sender](https://aime-portal.neri.moe/) 连接同一房间并发送 20 位 Access Code，或使用 [HINATA Go](/go/) 发送卡片。需要加密时，可在 `[hinata]` 下添加 `remotePassword=你的密码`，发送端也必须使用相同密码。不使用无线刷卡时无需添加这些配置。
 
 ### 4. 启动游戏
 
-连接读卡器并启动游戏，在游戏请求刷卡时刷卡即可。TAL 模式仅使用 HINATA 读卡器和远程刷卡后端，不读取 `aime.txt`、`felica.txt`，也不使用 `dllMux`。
+连接读卡器并启动游戏，在游戏请求刷卡时刷卡即可。在 TAL 下，HINATA IO 只使用 HINATA 读卡器和无线刷卡两种卡片来源，不读取 `aime.txt`、`felica.txt`，也不使用 `dllMux`。

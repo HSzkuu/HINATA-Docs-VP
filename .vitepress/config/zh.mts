@@ -7,8 +7,18 @@ export const zh = defineConfig({
 
   themeConfig: {
     nav: [
-      { text: '更新动态<span class="whats-new-dot" aria-hidden="true"></span>', link: '/whats-new' },
+      {
+        text: '产品',
+        items: [
+          { text: 'HINATA 读卡器', link: '/usage' },
+          { text: 'HINATA Go', link: '/go/' },
+          { text: 'HINATA IO', link: '/io/' }
+        ]
+      },
+      { text: '配置游戏', link: '/game-setting/' },
       { text: '下载中心', link: '/downloads' },
+      { text: '公告', link: '/notice' },
+      { text: '更新动态<span class="whats-new-dot" aria-hidden="true"></span>', link: '/whats-new' },
       { text: '购买 & 售后', link: '/purchase_contact' },
       {
         text: '视频',
@@ -21,96 +31,85 @@ export const zh = defineConfig({
     ],
 
     sidebar: [
-      { text: '更新动态', link: '/whats-new' },
       {
-        text: '快速开始',
+        text: '开始',
         collapsed: false,
         items: [
-          { text: '目录', link: '/guide' },
-          { text: '使用方式', link: '/usage' },
-          { text: '下载中心', link: '/downloads' }
+          { text: '选择你的搭配', link: '/guide' },
+          { text: '公告', link: '/notice' },
+          { text: '下载中心', link: '/downloads' },
+          { text: '更新动态', link: '/whats-new' }
         ]
-        
+      },
+      {
+        text: 'HINATA 读卡器',
+        collapsed: false,
+        items: [
+          { text: '使用方式', link: '/usage' },
+          { text: '管理读卡器', link: '/configuration' },
+          { text: '固件更新', link: '/update/' },
+          { text: '购买 & 售后', link: '/purchase_contact' }
+        ]
+      },
+      {
+        text: 'HINATA Go',
+        collapsed: false,
+        items: [
+          { text: '开始使用', link: '/go/' },
+          { text: '读取卡片信息', link: '/go/features/read-card-info' },
+          { text: '连接游戏', link: '/go/features/game-connection' },
+          { text: '卡片管理', link: '/go/features/cards' },
+          { text: '写入卡片', link: '/go/features/write-card' },
+          { text: '模拟卡片', link: '/go/features/emulate-card' }
+        ]
+      },
+      {
+        text: 'HINATA IO',
+        collapsed: false,
+        items: [
+          { text: '简介', link: '/io/' },
+          { text: '在 srs 上使用', link: '/io/srs' },
+          { text: '在 segatools 上使用', link: '/io/segatools' },
+          { text: '无线刷卡', link: '/io/remote' }
+        ]
       },
       {
         text: '配置游戏',
         collapsed: false,
         items: [
-              { text: '目录', link: '/game-setting/' },
-              {
-                text: 'SEGA 游戏',
-                collapsed: true,
-                items: [
-                  { text: 'GUI 配置（推荐）', 
-                    collapsed: false,
-                    items: [
-                      { text: '配置说明', link:'/game-setting/sega/hinata-client/' },
-                      { text: '高级设置', link: '/game-setting/sega/hinata-client/advanced' }
-                    ]
-                  },
-                  { text: '手动配置', 
-                    collapsed: true,
-                    items: [
-                      { text: '配置说明', link:'/game-setting/sega/manual/'},
-                      { text: '官方串口协议', 
-                        collapsed: true,
-                        items: [
-                          { text: '使用方法', link: '/game-setting/sega/manual/serial/'},
-                          { text: '修改游戏所需的端口号', link: '/game-setting/sega/manual/serial/com_port'}
-                        ]
-                      },
-                      { text: 'AimeIO',
-                        collapsed: true,
-                        items: [
-                          { text: '使用方法', link: '/game-setting/sega/manual/aimeio/' },
-                          { text: '扩展功能', link: '/game-setting/sega/manual/aimeio/extension' }
-                        ] 
-                      },
-                    ] 
-                  },
-                  { text: '游戏内测试读卡器', link: '/game-setting/sega/in_game_test' },
-                  { text: '常见问题', link: '/game-setting/sega/qa' },
-                  { text: '连接到 KDX', link: '/kdx' }
-                ]
-
-              },
-              { text: 'KONAMI 游戏', link: '/game-setting/konami/' },
-              { text: 'Bandai Namco 游戏', link: '/game-setting/bandai-namco/' }
-            ]
-        },
-        { text: 'HINATA Go', 
-          collapsed: false,
-          items: [
-            { text: '开始使用', link: '/go/' },
-            { text: '功能', 
-              collapsed: true,
-              items: [
-                { text: '读取卡片信息', link: '/go/features/read-card-info' },
-                { text: '连接游戏作为读卡器', link: '/go/features/game-connection' },
-                { text: '卡片管理', link: '/go/features/cards' },
-                { text: '写入卡片', link: '/go/features/write-card' },
-                { text: '模拟卡片', link: '/go/features/emulate-card' }
-              ]
-            }
-          ]
-        },
-        {
-            text: '设备管理',
-            collapsed: false,
+          { text: '选择路线', link: '/game-setting/' },
+          {
+            text: 'SEGA',
+            collapsed: true,
             items: [
-              { text: '管理 HINATA 读卡器', link: '/configuration' },
-              { text: '固件更新', link: '/update/' }
+              { text: 'HINATA Client', link: '/game-setting/sega/hinata-client/' },
+              { text: 'HINATA Client 高级设置', link: '/game-setting/sega/hinata-client/advanced' },
+              { text: '串口模式', link: '/game-setting/sega/manual/serial/' },
+              { text: '修改游戏的端口号', link: '/game-setting/sega/manual/serial/com_port' },
+              { text: '游戏内测试读卡器', link: '/game-setting/sega/in_game_test' },
+              { text: '连接到 KDX', link: '/kdx' }
             ]
-        },
-        { text: '生态',
-          collapsed: true,
-          items: [
-            { text: 'PN532 直通生态', link: '/integration/pn532/' },
-            { text: 'Rust HINATA 库', link: '/integration/rustlib/' },
-            { text: 'HID 通信协议', link: '/integration/hid-protocol/' }
-          ]
-        },
-      { text: '购买 & 售后', link: '/purchase_contact' }
+          },
+          { text: 'KONAMI', link: '/game-setting/konami/' },
+          { text: 'Bandai Namco', link: '/game-setting/bandai-namco/' }
+        ]
+      },
+      {
+        text: '排查问题',
+        collapsed: false,
+        items: [
+          { text: 'SEGA 常见问题', link: '/game-setting/sega/qa' }
+        ]
+      },
+      {
+        text: '开发者',
+        collapsed: true,
+        items: [
+          { text: 'PN532 直通', link: '/integration/pn532/' },
+          { text: 'Rust 库', link: '/integration/rustlib/' },
+          { text: 'HID 通信协议', link: '/integration/hid-protocol/' }
+        ]
+      }
     ],
 
     docFooter: {

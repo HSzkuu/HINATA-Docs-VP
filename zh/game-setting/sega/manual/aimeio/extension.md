@@ -1,5 +1,9 @@
 # AimeIO 扩展功能
 
+::: tip
+HINATA IO 在 segatools 上的用法已移至[在 segatools 上使用](/io/segatools)。
+:::
+
 ::: warning
 请勿随意添加使用扩展功能，请务必确认自己需要使用该扩展功能再添加
 :::

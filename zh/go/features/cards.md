@@ -19,4 +19,4 @@
 
 ![add-card](assets/add-card.jpg)
 
-Access Code 必须为 **非 3 开头的 20 位数字**
+Access Code 为 **20 位数字**。以 `3` 开头的按 Banapassport 卡号处理，须为合法的 Banapassport 卡号；其余为 Aime 卡号。

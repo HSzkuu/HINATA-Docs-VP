@@ -2,6 +2,8 @@
 
 ## AimeIO 模式下的高级设置
 
+HINATA Client 中的「AimeIO 模式」即使用 [HINATA IO](/io/)。这里的各项对应 HINATA IO 的设置，含义见[在 segatools 上使用](/io/segatools)。
+
 ![aimeio-advanced](<assets/aimeio-advanced.png>)
 
 ### 远程刷卡服务器地址（serverUrl）
@@ -58,7 +60,7 @@ https://aime-ws.neri.moe/cerisebouquet
 * `mageki.dll`
 * `yubideck.dll`
 
-添加后 HINATA 会在运行时 **同时加载这些 AimeIO 设备**。
+添加后 HINATA IO 会在运行时 **同时加载这些 AimeIO 设备**。
 
 
 ## COM 串口模式下的高级设置

@@ -7,29 +7,26 @@ hero:
   tagline: "泛用多功能街机游戏读卡器"
   actions:
     - theme: brand
-      text: 快速开始
-      link: ./guide
+      text: 选择你的搭配
+      link: /guide
     - theme: alt
       text: 下载中心
-      link: ./downloads
-    - theme: alt
-      text: HINATA Go
-      link: ./go/
+      link: /downloads
 
 features:
-  - title: 三社游戏支持 & 全自动切换
+  - title: HINATA 读卡器
     details: |
-      支持 SEGA、KONAMI、BANDAI NAMCO 三家主流街机游戏<br>根据游戏类型与协议自动切换，无需手动配置
-    link: ./game-setting/
-    linkText: 配置游戏
-  - title: 设备管理 & 固件更新
+      接在游戏电脑或手机上的 USB 读卡器，用于在 SEGA、KONAMI、Bandai Namco 的街机游戏上刷实体卡。它是硬件本体。
+    link: /usage
+    linkText: 使用方式
+  - title: HINATA Go
     details: |
-      通过 HINATA Go 与 HINATA Client 可视化管理设备与 CardIO 设置<br>支持卡片管理与写入、PN532 直通模式等扩展功能<br>固件不定期更新，以支持新功能与兼容性改进
-    link: ./configuration
-    linkText: 管理读卡器
-  - title: 售后服务
+      Android、iOS 和网页上的应用，用于保存卡片、读取卡片信息并把卡号发送到游戏。不需要读卡器，接上读卡器后可以管理读卡器。
+    link: /go/
+    linkText: 开始使用
+  - title: HINATA IO
     details: |
-      一年内非人为损坏只换不修<br>提供 QQ 群与私聊支持，问题集中处理
-    link: ./purchase_contact
-    linkText: 购买 & 售后
+      装在游戏电脑上的 DLL，把读卡器或 HINATA Go 送来的卡片交给游戏。不需要读卡器，配合 HINATA Go 即可无线刷卡。
+    link: /io/
+    linkText: 简介
 ---

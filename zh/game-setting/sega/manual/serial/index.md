@@ -81,7 +81,7 @@
    ; enable=0 用于关闭 Segatools 的读卡器 hook
    ; 使用官方串口 IO 时必须这样设置
 
-   ; 如果存在 [aimeio] 条目（例如使用过 HINATA 的 AimeIO 模式，
+   ; 如果存在 [aimeio] 条目（例如使用过 HINATA IO，
    ; 或 mageki、nageki 等），请将其注释或直接删除
    ;[aimeio]
    ;path=hinata.dll
@@ -93,6 +93,6 @@
 
 ## 其他页面
 
-* [AimeIO 方式连接 SEGA 游戏](../aimeio/index.md)
+* [在 segatools 上使用 HINATA IO](/io/segatools)
 * [游戏内测试读卡器](../../in_game_test.md)
 * [KONAMI 游戏设置](../../../konami/index.md)

@@ -1,0 +1,76 @@
+# 在 srs 上使用
+
+本页说明如何把 HINATA IO 装进 [srs](https://github.com/nerimoe/srs)，以及它在 srs 上有哪些设置。srs 取代 segatools，HINATA IO 在其中是一个原生插件。
+
+## 要求
+
+| 项目 | 要求 |
+| :--- | :--- |
+| HINATA IO | 64 位的 `hinata.dll`。在 srs 上只能使用 64 位 |
+| srs 版本 | HINATA IO 1.2.8 起需要 srs 0.4.1 或更高版本。两者的接口必须对应，更换其中一个时请同时更新另一个 |
+| 读卡器 | 可选 |
+
+## 安装
+
+1. 从 [Releases](https://github.com/Project-HINATA/hinata-neo-pub/releases) 下载 64 位的 `hinata.dll`。
+2. 把它放进 `srs.exe` 旁边的 `srs_plugins` 文件夹。
+3. 如果之前装过 `hinata_srs.dll`，将其删除。`hinata.dll` 已经取代它。
+4. 启动 srs。插件名为 `hinata`，列在「读卡」分类下。
+
+之后 `hinata.dll` 由 srs 负责更新，不需要手动替换。
+
+## 有读卡器和没有读卡器
+
+| 情况 | 行为 |
+| :--- | :--- |
+| 接有读卡器 | 插件直接用读卡器回应游戏的读卡器指令，把游戏的灯光同步到读卡器上，并可读取交通联合卡 |
+| 没有读卡器 | 经网络送来的卡片放到 srs 自带的模拟读卡器上 |
+
+两种来源可以同时使用：接有读卡器时，经网络送来的卡片照常生效。两边同时有卡时，读卡器上的卡优先。
+
+读卡器可以在 srs 运行期间插入和拔出，也可以同时接多台。
+
+经网络送卡的做法见[无线刷卡](/io/remote)。
+
+## 设置
+
+设置写在 `srs.toml` 的 `[hinata]` 一节，也可以在 srs 的设置页面里修改，那里显示的是下表中的名称。在 srs 上，HINATA IO 不读取任何 ini 文件。
+
+| 键 | 设置页中的名称 | 默认值 | 作用 |
+| :--- | :--- | :--- | :--- |
+| `lights` | 灯光 | `true` | 在读卡器上显示游戏读卡器的灯光 |
+| `prefetch` | 预读 | `true` | 游戏等待检测卡片期间，预先读取卡片中不变的内容并缓存到卡片移开为止，加快游戏读卡 |
+| `log_level` | 日志级别 | `info` | `error`、`warn`、`info`、`debug` 或 `trace` |
+| `report_url` | 上报地址 | 空，不上报 | 游戏读到卡片时，把卡片信息上报到该地址 |
+| `brightness` | 亮度 | `255` | 读卡器灯光的亮度，0 到 255 |
+| `tunion` | 交通联合卡 | `false` | 读取中国交通联合卡，游戏将其识别为 Aime 卡 |
+| `server_url` | 平台地址 | 空，不连接 | 通过网络接收卡片时连接的地址，即无线刷卡的中继地址 |
+| `remote_password` | 远程密码 | 空 | 无线刷卡的密码，用于端到端加密 |
+| `cabinet_monitor` | 机台监控 | `false` | 向所连接的平台上报机台的币数、点数和游戏运行状态 |
+| `cabinet_sysfile` | sysfile.dat 路径 | 空，使用 srs 的 amfs 文件夹中的 `sysfile.dat` | 机台监控读取的 `sysfile.dat` |
+
+修改后立即生效，以下情况除外：
+
+- `prefetch` 在重新启动 srs 后生效。
+- `cabinet_sysfile` 在重新启动游戏后生效。
+- 把已经填写的某一项删掉、恢复为默认值，在重新启动 srs 后生效。
+
+`remote_password` 的值不会显示在设置页上。HINATA IO 的日志写入 srs 的日志，不另外生成 `hinata.log`。
+
+示例：
+
+```toml
+[hinata]
+lights = true
+brightness = 255
+server_url = "wss://aime-ws.neri.moe/<房间 id>"
+remote_password = ""
+```
+
+## 由 srs 提供的功能
+
+下列功能在 segatools 上由 HINATA IO 完成，在 srs 上属于 srs 自身，请在 srs 中设置：
+
+- 卡号文件与刷卡键
+- 串接其他 IO DLL
+- 更新（包括更新 `hinata.dll`）
