@@ -40,7 +40,7 @@
 | 与刷卡键共存 | 可以 | 不可以 |
 | `Amusement IC` 的卡号 | segatools 上直接从卡片读取，srs 上由服务器返回 | 由服务器返回。未接入 AimeDB 的服务器会返回 `0008` 开头的错误卡号 |
 | 读卡器没有连上时 | 游戏照常运行 | 游戏断开网络 |
-| 用 `Amusement IC` 登录 SEGA 官服 | segatools 上不可以 | 可以 |
+| 用 `Amusement IC` 登录 SEGA 官服 | srs 上可以，segatools 上不可以 | 可以 |
 
 没有特殊需求时使用 HINATA IO。SDHD 2.55 的情况不同，见[公告](/notice)。
 
