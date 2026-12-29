@@ -17,4 +17,4 @@
 ## 其他页面
 - [串口方式连接游戏](manual/serial/index.md)
 - [在 segatools 上使用 HINATA IO](/io/segatools)
-- [KONAMI 游戏设置](../konami/index.md)
+- [常见问题](/game-setting/sega/qa)

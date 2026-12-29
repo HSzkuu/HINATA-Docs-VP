@@ -7,8 +7,8 @@ hero:
   tagline: "泛用多功能街机游戏读卡器"
   actions:
     - theme: brand
-      text: 选择你的搭配
-      link: /guide
+      text: 连接到游戏
+      link: /game-setting/
     - theme: alt
       text: 下载中心
       link: /downloads

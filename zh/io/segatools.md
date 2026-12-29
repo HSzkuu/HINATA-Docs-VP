@@ -108,3 +108,9 @@ dllMux=MU3Input.dll|amnet.dll
 ## 日志
 
 HINATA IO 把日志写到游戏运行目录下的 `hinata.log`，每次启动时清空重写。排查问题时把 `logLevel` 改为 `debug`。
+
+## 下一步
+
+- [在游戏内测试读卡器](/game-setting/sega/in_game_test)
+- 用手机发送卡片：[无线刷卡](/io/remote)
+- 遇到问题：[常见问题](/game-setting/sega/qa)

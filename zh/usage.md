@@ -22,7 +22,7 @@ HINATA 有多种使用方式，不单单是游戏读卡器
 ::: warning ⚠️ HINATA Lite 用户请更新设备和 HINATA IO
 HINATA Lite 过去读取部分兼容卡片时曾需要使用铜箔贴纸。新版扫描流程已经在软件层面解决该问题，更新后不再需要铜箔贴纸。
 
-请将读卡器[更新至最新固件](/update/)，并从[下载中心](/downloads)安装最新版 HINATA IO。自 2026 年 8 月 15 日起发货的 HINATA Lite 将不再附送铜箔贴纸，因为已经不再需要。
+请将读卡器[更新至最新固件](/configuration#更新固件)，并从[下载中心](/downloads)安装最新版 HINATA IO。自 2026 年 8 月 15 日起发货的 HINATA Lite 将不再附送铜箔贴纸，因为已经不再需要。
 :::
 
 ## (可选) 为赠送的白卡写入 Aime 卡号

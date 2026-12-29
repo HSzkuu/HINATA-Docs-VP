@@ -8,12 +8,7 @@ HINATA Client 中的「AimeIO 模式」即使用 [HINATA IO](/io/)。这里的�
 
 ### 远程刷卡服务器地址（serverUrl）
 
-用于启用[无线刷卡](/io/remote)：没有读卡器或没有实体卡时，从 HINATA Go 或网页把卡号发送到游戏。
-
-1. 在 **远程刷卡服务器地址 (serverUrl)** 输入 `wss://aime-ws.neri.moe/REPLACEME`，并把 `REPLACEME` 改成自己取的一串英文，例如 `wss://aime-ws.neri.moe/cerisebouquet`。取一个不易与他人重复的。
-2. 点击 **应用更改**。
-
-发送卡片的方法见[无线刷卡](/io/remote#第二步-设置-hinata-go)。
+用于启用[无线刷卡](/io/remote)，填写的地址见其中的[设置游戏电脑](/io/remote#第一步-设置游戏电脑)。填写后点击 **应用更改**。
 
 ### 第三方 AimeIO DLL 挂载（dllMux）
 

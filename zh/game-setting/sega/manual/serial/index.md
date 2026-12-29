@@ -95,4 +95,4 @@
 
 * [在 segatools 上使用 HINATA IO](/io/segatools)
 * [游戏内测试读卡器](../../in_game_test.md)
-* [KONAMI 游戏设置](../../../konami/index.md)
+* [常见问题](/game-setting/sega/qa)

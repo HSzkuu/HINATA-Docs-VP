@@ -70,15 +70,10 @@ autoUpdate=1
 
 #### 可选：无线刷卡
 
-在 `hinata.ini` 的同一 `[hinata]` 条目下添加：
-
-```ini
-; 将 REPLACEME 替换为自己的房间名
-serverUrl=wss://aime-ws.neri.moe/REPLACEME
-```
-
-通过 [AimeIO Sender](https://aime-portal.neri.moe/) 连接同一房间并发送 20 位 Access Code，或使用 [HINATA Go](/go/) 发送卡片。需要加密时，可在 `[hinata]` 下添加 `remotePassword=你的密码`，发送端也必须使用相同密码。不使用无线刷卡时无需添加这些配置。
+在同一 `[hinata]` 条目下填写 `serverUrl` 和可选的 `remotePassword`，写法与发送端的设置见[无线刷卡](/io/remote)。
 
 ### 4. 启动游戏
 
 连接读卡器并启动游戏，在游戏请求刷卡时刷卡即可。在 TAL 下，HINATA IO 只使用 HINATA 读卡器和无线刷卡两种卡片来源，不读取 `aime.txt`、`felica.txt`，也不使用 `dllMux`。
+
+遇到问题见[常见问题](/game-setting/sega/qa)。

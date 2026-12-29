@@ -23,6 +23,7 @@ Go 与 IO 之间没有局域网直连，两边都必须能访问中继。
 | :--- | :--- | :--- | :--- |
 | segatools | `segatools.ini` 的 `[aimeio]` | `serverUrl` | `remotePassword` |
 | srs | `srs.toml` 的 `[hinata]` | `server_url` | `remote_password` |
+| TAL（太鼓之达人） | `hinata.ini` 的 `[hinata]` | `serverUrl` | `remotePassword` |
 
 中继地址写成 `wss://<中继>/<房间 id>`，也可以写成 http(s) 地址。
 
@@ -42,7 +43,7 @@ server_url = "wss://aime-ws.neri.moe/<房间 id>"
 remote_password = "<密码>"
 ```
 
-其余设置见[在 segatools 上使用](/io/segatools)和[在 srs 上使用](/io/srs)。太鼓之达人（TAL）的写法见 [Bandai Namco](/game-setting/bandai-namco/)。
+HINATA IO 的安装见[在 srs 上使用](/io/srs)、[在 segatools 上使用](/io/segatools)和[太鼓之达人](/game-setting/bandai-namco/#hinata-io-太鼓之达人)。使用 HINATA Client 时，在[高级设置](/game-setting/sega/hinata-client/advanced)中填写。
 
 ## 第二步：设置 HINATA Go
 
@@ -52,6 +53,8 @@ remote_password = "<密码>"
 | :--- | :--- |
 | 地址 | `https://<中继>/<同一个房间 id>` |
 | 密码 | 与游戏电脑上相同；没有设置密码则留空 |
+
+![instance](../go/features/assets/instance.jpg)
 
 之后在 HINATA Go 中把卡片发送到这个实例，操作见[连接游戏](/go/features/game-connection)。
 
@@ -67,20 +70,15 @@ remote_password = "<密码>"
 
 | 卡片 | 说明 |
 | :--- | :--- |
-| Aime | 20 位卡号，不以 `3` 开头 |
-| Banapassport | 以 `3` 开头的卡号 |
+| Aime、Banapassport | 见[卡号规则](/go/features/cards#卡号规则) |
 | Amusement IC | |
 | FeliCa | 发送 IDm |
 
 卡片可以是 HINATA Go 卡包里保存的，也可以是手动输入的，这两种都不需要读卡器和手机 NFC。
 
-## 发送到 KONAMI 游戏
+KONAMI 游戏不经过 HINATA IO，见[发送到 SpiceAPI](/go/features/game-connection#spiceapi)。
 
-HINATA Go 还可以把卡片发给 SpiceAPI。这条路线不经过 HINATA IO。
+## 下一步
 
-| 项目 | 说明 |
-| :--- | :--- |
-| 可以发送的卡片 | FeliCa 的 IDm，或以 `E004` 开头的 ISO15693 UID |
-| 连接方式 | TCP，地址写成 `ip:端口`；或 WebSocket |
-
-设置步骤见[连接游戏](/go/features/game-connection)。
+- [在 HINATA Go 中发送卡片](/go/features/game-connection#发送卡号到游戏)
+- 刷不上卡时见[常见问题](/game-setting/sega/qa#无线刷卡)

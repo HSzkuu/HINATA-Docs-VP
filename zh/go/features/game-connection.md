@@ -9,23 +9,7 @@ HINATA Go 可以把卡片发送到游戏。先为游戏添加一个实例（Inst
 
 ## HINATA IO
 
-游戏电脑上需要先装好 HINATA IO，并设置中继地址：
-
-| 游戏的运行方式 | 安装与设置 |
-| :--- | :--- |
-| srs | [在 srs 上使用](/io/srs) |
-| segatools | [在 segatools 上使用](/io/segatools)，或使用 [HINATA Client](/game-setting/sega/hinata-client/) 的图形界面 |
-| TAL | [Bandai Namco](/game-setting/bandai-namco/) |
-
-中继地址、房间 id 和密码的写法见[无线刷卡](/io/remote)。以公共中继 `aime-ws.neri.moe` 为例，它需要能够访问 Cloudflare 的网络环境。
-
-1. 在游戏电脑上，把中继地址设为 `wss://aime-ws.neri.moe/<房间 id>`。房间 id 是自己取的一串英文，取一个不易与他人重复的。
-2. 安装并打开 [HINATA Go](/go/#下载与访问)。
-3. 添加一个实例，名称自定，URL 填 `https://aime-ws.neri.moe/<同一个房间 id>`。游戏电脑上设置了密码时，这里填相同的密码。
-
-   ![instance](assets/instance.jpg)
-
-4. 启动游戏，按下文把卡片发送到这个实例。
+游戏电脑上安装 HINATA IO，再让它和 HINATA Go 连到同一个中继房间。两边的设置步骤见[无线刷卡](/io/remote)，完成后按下文[发送卡号到游戏](#发送卡号到游戏)。
 
 ## SpiceAPI
 

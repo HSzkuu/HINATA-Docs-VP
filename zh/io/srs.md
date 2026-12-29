@@ -86,3 +86,9 @@ remote_password = ""
 - 卡号文件与刷卡键
 - 串接其他 IO DLL
 - 更新（包括更新 `hinata.dll`）
+
+## 下一步
+
+- [在游戏内测试读卡器](/game-setting/sega/in_game_test)
+- 用手机发送卡片：[无线刷卡](/io/remote)
+- 遇到问题：[常见问题](/game-setting/sega/qa)

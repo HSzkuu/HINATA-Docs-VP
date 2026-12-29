@@ -61,4 +61,5 @@
 
 ## 其他页面
 - [调整 CardIO 读卡限制](/configuration)
-- [SEGA 游戏设置](../sega/hinata-client/index.md)
+- [其他游戏的配置](/game-setting/)
+- [常见问题](/game-setting/sega/qa)

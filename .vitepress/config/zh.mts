@@ -35,10 +35,31 @@ export const zh = defineConfig({
         text: '开始',
         collapsed: false,
         items: [
-          { text: '选择你的搭配', link: '/guide' },
           { text: '公告', link: '/notice' },
           { text: '下载中心', link: '/downloads' },
           { text: '更新动态', link: '/whats-new' }
+        ]
+      },
+      {
+        text: '配置游戏',
+        collapsed: false,
+        items: [
+          { text: '选择方式', link: '/game-setting/' },
+          {
+            text: 'SEGA',
+            collapsed: false,
+            items: [
+              { text: 'srs + HINATA IO', link: '/io/srs' },
+              { text: 'segatools + HINATA IO', link: '/io/segatools' },
+              { text: 'segatools 串口模式', link: '/game-setting/sega/manual/serial/' },
+              { text: '修改游戏的端口号', link: '/game-setting/sega/manual/serial/com_port' },
+              { text: 'HINATA Client', link: '/game-setting/sega/hinata-client/' },
+              { text: 'HINATA Client 高级设置', link: '/game-setting/sega/hinata-client/advanced' },
+              { text: '游戏内测试读卡器', link: '/game-setting/sega/in_game_test' }
+            ]
+          },
+          { text: 'KONAMI', link: '/game-setting/konami/' },
+          { text: 'Bandai Namco', link: '/game-setting/bandai-namco/' }
         ]
       },
       {
@@ -46,8 +67,8 @@ export const zh = defineConfig({
         collapsed: false,
         items: [
           { text: '使用方式', link: '/usage' },
-          { text: '管理读卡器', link: '/configuration' },
-          { text: '固件更新', link: '/update/' },
+          { text: '设置与固件', link: '/configuration' },
+          { text: '连接到 Kanade DX', link: '/kdx' },
           { text: '购买 & 售后', link: '/purchase_contact' }
         ]
       },
@@ -68,41 +89,19 @@ export const zh = defineConfig({
         collapsed: false,
         items: [
           { text: '简介', link: '/io/' },
-          { text: '在 srs 上使用', link: '/io/srs' },
-          { text: '在 segatools 上使用', link: '/io/segatools' },
           { text: '无线刷卡', link: '/io/remote' }
-        ]
-      },
-      {
-        text: '配置游戏',
-        collapsed: false,
-        items: [
-          { text: '选择路线', link: '/game-setting/' },
-          {
-            text: 'SEGA',
-            collapsed: true,
-            items: [
-              { text: 'HINATA Client', link: '/game-setting/sega/hinata-client/' },
-              { text: 'HINATA Client 高级设置', link: '/game-setting/sega/hinata-client/advanced' },
-              { text: '串口模式', link: '/game-setting/sega/manual/serial/' },
-              { text: '修改游戏的端口号', link: '/game-setting/sega/manual/serial/com_port' },
-              { text: '游戏内测试读卡器', link: '/game-setting/sega/in_game_test' },
-              { text: '连接到 KDX', link: '/kdx' }
-            ]
-          },
-          { text: 'KONAMI', link: '/game-setting/konami/' },
-          { text: 'Bandai Namco', link: '/game-setting/bandai-namco/' }
         ]
       },
       {
         text: '排查问题',
         collapsed: false,
         items: [
-          { text: 'SEGA 常见问题', link: '/game-setting/sega/qa' }
+          { text: '常见问题', link: '/game-setting/sega/qa' }
         ]
       },
       {
         text: '开发者',
+        link: '/integration/',
         collapsed: true,
         items: [
           { text: 'PN532 直通', link: '/integration/pn532/' },

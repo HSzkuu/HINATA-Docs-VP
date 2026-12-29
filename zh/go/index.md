@@ -9,6 +9,28 @@ HINATA Go 是一款多平台的 NFC 卡片工具与无线刷卡器（无需购�
 * **卡片模拟**：连接 HINATA 读卡器后，可让读卡器模拟已保存的 NDEF 数据集、FeliCa 卡、Amusement IC 或 MIFARE Classic 1K 卡，供手机或其他读卡设备读取。
 * **外接读卡器管理**：连接实体 HINATA 读卡器后，可进行硬件设置修改及固件 OTA 升级： [管理 HINATA 读卡器](/configuration)
 
+## 需要什么设备
+
+| 功能 | 只用应用 | 手机 NFC | HINATA 读卡器 |
+| :--- | :--- | :--- | :--- |
+| 保存卡片、手动输入卡号、导入导出 | ✓ | | |
+| 把保存或输入的卡片[发送到游戏](/go/features/game-connection) | ✓ | | |
+| [读取卡片信息](/go/features/read-card-info) | | ✓ | ✓ |
+| [写入 MIFARE Classic 白卡](/go/features/write-card) | | 仅 Android | ✓ |
+| [模拟卡片](/go/features/emulate-card) | | | ✓ |
+| [修改读卡器设置、更新固件](/configuration) | | | ✓ |
+
+「✓」表示有其中任意一种即可。
+
+| 设备 | 能否连接读卡器 |
+| :--- | :--- |
+| Android | 能，通过 USB-OTG |
+| 电脑浏览器（go.neri.moe） | 能 |
+| 搭载 M 系列芯片的 iPad | 能，需要 HINATA Go 2.13.0 或更高版本 |
+| iPhone | 不能 |
+
+iPhone 的 NFC 不能读取 MIFARE Classic，读不了旧式 Aime、Banapassport 卡，也不能写白卡。这类卡的卡号可以手动输入后再发送。
+
 ## 开源地址
 <Links
   :items="[

@@ -37,3 +37,9 @@
    ![hinata-client-mode-select](assets/hinata-client-mode-select.png)
 
 3. 点击```应用更改```按钮即设置完成，可以开始使用读卡器了
+
+## 下一步
+
+- [在游戏内测试读卡器](/game-setting/sega/in_game_test)
+- 用手机发送卡片：[无线刷卡](/io/remote)
+- 遇到问题：[常见问题](/game-setting/sega/qa)
