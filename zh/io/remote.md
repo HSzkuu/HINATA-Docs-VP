@@ -55,6 +55,8 @@ remote_password = "<密码>"
 
 之后在 HINATA Go 中把卡片发送到这个实例，操作见[连接游戏](/go/features/game-connection)。
 
+没有手机时，可以用网页 [AimeIO Sender](https://aime-portal.neri.moe/) 代替 HINATA Go：把网页上 URL 一栏的房间 id 改成同一个，输入 20 位 Access Code，点击 **Send**。
+
 ## 加密
 
 设置了密码时，卡片在 Go 与 IO 之间端到端加密，算法为 AES-256-GCM，中继看不到卡片内容。

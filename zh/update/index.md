@@ -35,11 +35,7 @@
 
 ### 开始使用
 
-解压后应存在以下文件：
-
-![hinata-client-files](assets/hinata-client-files.png)
-
-双击 `hinata_client.exe` 打开 HINATA Clients
+运行下载的 `hinata_client-win-setup.exe`，按提示完成安装，然后打开 HINATA Client。
 
 ### 固件更新
 

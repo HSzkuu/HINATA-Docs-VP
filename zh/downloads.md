@@ -1,9 +1,6 @@
 # 下载中心
 
-这里可以找到所有本使用文档内包含的下载链接及网页工具。
-::: warning 
-## 来这里前请先确保你已经看过文档内的其他内容了
-:::
+这里可以找到所有本使用文档内包含的下载链接及网页工具。不确定需要哪一个时，请先看[选择你的搭配](/guide)。
 
 ## HINATA Client
 
@@ -36,7 +33,7 @@ HINATA Go 是一款多平台 NFC 卡片工具，支持卡片信息查看、卡�
   <a href="https://play.google.com/store/apps/details?id=moe.neri.hinatago&hl=zh" target="_blank" rel="noopener noreferrer">
     <img src="/assets/get-it-on-google-play.svg" alt="Get it on Google Play" style="height: 40px;" class="no-zoom" />
   </a>
-  <a href="https://github.com/nerimoe/hinata_go/releases" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/Project-HINATA/hinata_go/releases/latest" target="_blank" rel="noopener noreferrer">
     <img src="/assets/download-on-android.svg" alt="Download APK for Android" style="height: 40px;" class="no-zoom" />
   </a>
   <a href="https://go.neri.moe" target="_blank" rel="noopener noreferrer">
@@ -60,7 +57,7 @@ HINATA IO 是装在游戏电脑上的 `hinata.dll`。同一个文件既是 srs �
     {
       name: 'hinata.dll 国际下载',
       desc: 'HINATA IO（64 位）',
-      link: 'https://github.com/nerimoe/hinata-neo-pub/raw/refs/heads/master/hinata.dll',
+      link: 'https://github.com/Project-HINATA/hinata-neo-pub/releases/latest/download/hinata.dll',
       linkText: '立即下载'
     }
   ]"

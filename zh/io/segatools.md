@@ -16,6 +16,8 @@
 
 如果使用的不是 `fufubot_segatools`，需要从 [Project-HINATA/segatools-banafix](https://github.com/Project-HINATA/segatools-banafix/releases) 下载受支持的 segatools，并替换游戏内对应的 `xxxhook.dll`。否则无法刷卡号以 `3` 开头的 Banapassport 兼容卡，包括旧版 Banapass 和 Hikari IC。
 
+游戏需要已经能够正常联网：进入游戏后显示绿色的地球图标。
+
 如果曾按[修改游戏的端口号](/game-setting/sega/manual/serial/com_port)改过 AMDaemon 的读卡器端口号，请先还原。
 
 ## 安装
@@ -36,6 +38,14 @@
 3. 启动游戏。
 
 如果启动后只有回车刷卡可用，读卡器没有灯光也刷不了卡，说明当前的 segatools 不支持 `aimeio`，需要更换 segatools。
+
+## segatools 的限制
+
+以下情况由 segatools 本身造成，HINATA IO 无法解决：
+
+- 刷 `Amusement IC` 时无法登录 SEGA 官服（SDGA、SDGS 等），本地服与私服不受影响。
+- 只有部分 segatools 能读取卡号以 `3` 开头的 Banapassport 兼容卡，见[要求](#要求)。这类卡片上没有 Amusement IC 标志，卡背为英文、韩文或中文。
+- 部分 segatools 对 FeliCa 卡片支持不完整。刷 `Hime` 等非 `Amusement IC` 的 FeliCa 卡片出现异常时，请更换 segatools，或改用[串口模式](/game-setting/sega/manual/serial/)。
 
 ## 卡片来源的顺序
 
@@ -82,6 +92,8 @@ HINATA IO 依次查找下面的文件：
 [aimeio]
 dllMux=MU3Input.dll|amnet.dll
 ```
+
+部分手台自带的读卡器，以及 `mageki`、`yubideck` 等提供 `aimeio` DLL 的程序，都可以这样串接。
 
 ## `[aime]` 的键
 

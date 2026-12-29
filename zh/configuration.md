@@ -19,6 +19,7 @@
 
 - Windows / macOS / Linux / ChromeOS 可以使用 HINATA Go 网页版
 - Android 可以使用 HINATA Go App
+- 搭载 M 系列芯片的 iPad 可以使用 HINATA Go App 2.13.0 或更高版本。首次使用需在「设置 → 隐私与安全性 → 驱动程序」中启用 HINATA Go
 
 如果你想更新固件，需要根据当前设备选择方式：
 
@@ -33,7 +34,7 @@
   <a href="https://play.google.com/store/apps/details?id=moe.neri.hinatago&hl=zh" target="_blank" rel="noopener noreferrer">
     <img src="/assets/get-it-on-google-play.svg" alt="Get it on Google Play" style="height: 40px;" />
   </a>
-  <a href="https://github.com/nerimoe/hinata_go/releases" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/Project-HINATA/hinata_go/releases/latest" target="_blank" rel="noopener noreferrer">
     <img src="/assets/download-on-android.svg" alt="Download APK for Android" style="height: 40px;" />
   </a>
   <a href="https://go.neri.moe" target="_blank" rel="noopener noreferrer">

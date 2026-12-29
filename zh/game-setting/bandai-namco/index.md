@@ -36,7 +36,7 @@
 
 下载最新版 **64 位** `hinata.dll`：
 
-- [点击下载（国际）](https://github.com/nerimoe/hinata-neo-pub/raw/refs/heads/master/hinata.dll)
+- [点击下载（国际）](https://github.com/Project-HINATA/hinata-neo-pub/releases/latest/download/hinata.dll)
 - [点击下载（中国大陆）](https://gitee.com/nerimoe/hinata-pub/raw/master/hinata.dll)
 
 将文件放入 `\Executable\Release\plugins\hinata.dll`。如果此前安装过 `cardio.dll` 或其他读卡器插件，请先将旧插件移出 `plugins` 目录，避免同时处理刷卡。

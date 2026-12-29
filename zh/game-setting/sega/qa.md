@@ -6,7 +6,7 @@
 
 ## Q: 为什么我在使用读卡器之前游戏能联网，但使用后就无法联网？
 **A:**  
-在关闭 Segatools 的模拟读卡器（Aime hook）后，如果游戏未能检测到真实读卡器，游戏会直接判定为异常并断网。  
+使用串口模式时，在关闭 Segatools 的模拟读卡器（Aime hook）后，如果游戏未能检测到真实读卡器，游戏会直接判定为异常并断网。  
 请检查读卡器是否正确连接，以及端口、模式等配置是否正确。
 
 ## Q: 我确认读卡器已连接（灯光可正常控制），但是无法刷卡？
@@ -23,7 +23,9 @@
 
 解决方案：
 - 更换服务器  
-- 或改用 **HINATA IO**（见[在 segatools 上使用](/io/segatools)。注意：**SDHD 2.55（CHUNITHM Mate Plus）** 玩家请暂先保留在串口模式，因为 HINATA IO 可能会无法扫描 `Amusement IC`，详见[公告](/notice)）
+- 或改用 **HINATA IO**（见[在 segatools 上使用](/io/segatools)。注意：**SDHD 2.55（CHUNITHM Mate Plus）** 玩家请暂先保留在串口模式，因为 HINATA IO 在 segatools 上可能会无法扫描 `Amusement IC`，详见[公告](/notice)）
+
+在 [srs](/io/srs) 上使用 HINATA IO 时，卡号同样由游戏向服务器查询，结果也取决于服务器。
 
 ## Q: 读卡器功能太少 / 有 Bug 怎么办？
 **A:**  

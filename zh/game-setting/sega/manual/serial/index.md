@@ -85,7 +85,7 @@
    ; 或 mageki、nageki 等），请将其注释或直接删除
    ;[aimeio]
    ;path=hinata.dll
-
+   ```
 
 2. 由于读卡器使用 *USB CDC* 类进行串口通信，通常 **无需修改波特率设置**
 
