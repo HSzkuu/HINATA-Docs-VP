@@ -57,4 +57,5 @@ Bind the lights as follows:
 
 ## Other Pages
 - [Adjust CardIO reading restrictions](/en/configuration)
-- [SEGA Game Settings](../sega/hinata-client/index.md)
+- [Configure other games](/en/game-setting/)
+- [FAQ](/en/game-setting/sega/qa)

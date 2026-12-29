@@ -1,9 +1,11 @@
 # Connecting to the Game via Official SEGA Serial Protocol
 
-::: tip Note
-When using the official SEGA serial card reader protocol, you need to disable Segatools' card reader hook.
+In serial mode, the game talks directly to the HINATA card reader over the official SEGA serial protocol, just as it does with an official card reader. This is a feature of the card reader itself and does not depend on srs, segatools, or HINATA IO.
 
-If the game fails to connect to the card reader after disabling the hook (for example, due to incorrect port number configuration), the game will directly disconnect from the network.
+::: tip Note
+srs and segatools emulate a card reader by default. In serial mode, turn it off so that the game can access the real card reader.
+
+If the game then fails to connect to the card reader (for example, due to incorrect port number configuration), the game will directly disconnect from the network.
 Please restart the game after confirming the configuration is correct.
 :::
 
@@ -72,7 +74,16 @@ Please ensure the game can connect to the network normally.
 After entering the game, it should display a **green globe icon**. Otherwise, please complete the network configuration first (this is out of the scope of this article).
 :::
 
-1. Open `segatools.ini` and modify the configuration as follows:
+1. Turn off the emulated card reader.
+
+   On srs, open `srs.toml` and set `nfc` in `[devices]` to `false`:
+
+   ```toml
+   [devices]
+   nfc = false
+   ```
+
+   On segatools, open `segatools.ini` and modify the configuration as follows:
 
    ```ini
    ; If there is no [aime] entry, please add it manually
@@ -81,7 +92,7 @@ After entering the game, it should display a **green globe icon**. Otherwise, pl
    ; enable=0 is used to disable Segatools' card reader hook
    ; It MUST be set this way when using the official serial IO
 
-   ; If an [aimeio] entry exists (for example, if you used HINATA's AimeIO mode,
+   ; If an [aimeio] entry exists (for example, if you used HINATA IO,
    ; or mageki / nageki, etc.), please comment it out or delete it directly
    ;[aimeio]
    ;path=hinata.dll
@@ -93,6 +104,6 @@ After entering the game, it should display a **green globe icon**. Otherwise, pl
 
 ## Other Pages
 
-* [Connecting to SEGA games via AimeIO](../aimeio/index.md)
+* [Use HINATA IO on segatools](/en/io/segatools)
 * [In-game card reader test](../../in_game_test.md)
-* [KONAMI Game Settings](../../../konami/index.md)
+* [FAQ](/en/game-setting/sega/qa)

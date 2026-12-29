@@ -6,7 +6,7 @@
 
 ::: warning
 This guide **only applies to users connecting via the Official SEGA Serial Protocol**.
-If you modified the configuration files following the tutorial below, but later want to use `Virtual Swiping (Enter Key)` or `AimeIO`,
+If you modified the configuration files following the tutorial below, but later want to use `Virtual Swiping (Enter Key)` or HINATA IO,
 please make sure to restore the configuration files to their default settings, otherwise they will not work properly.
 :::
 

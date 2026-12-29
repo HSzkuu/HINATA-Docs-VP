@@ -1,35 +1,47 @@
-# Connect HINATA to Games
+# Configure Games
+
+This page lists the ways to use cards in games, by game maker. Choose one and follow the steps on its page.
+
+If this is your first time using a HINATA card reader, [connect and test it](/en/usage) first.
+
+::: warning
+If you play SDHD 2.55 (CHUNITHM), read the [notice](/en/notice) first.
+:::
+
+| Game | Method | Card reader | Phone only |
+| :--- | :--- | :--- | :--- |
+| SEGA | [srs + HINATA IO](/en/io/srs) | ✓ | ✓ |
+| SEGA | [segatools + HINATA IO](/en/io/segatools) | ✓ | ✓ |
+| SEGA | [Serial mode](/en/game-setting/sega/manual/serial/) | ✓ | ✗ |
+| KONAMI | [CardIO of the card reader](/en/game-setting/konami/) | ✓ | ✗ |
+| KONAMI | [HINATA Go to SpiceAPI](/en/go/features/game-connection#spiceapi) | ✗ | ✓ |
+| Taiko no Tatsujin | [TAL + HINATA IO](/en/game-setting/bandai-namco/#hinata-io-taiko-no-tatsujin) | ✓ | ✓ |
+| Bandai Namco | [Native protocol](/en/game-setting/bandai-namco/) | ✓ | ✗ |
+
+- **Card reader**: tap physical cards on a HINATA card reader connected to the game PC.
+- **Phone only**: send cards to the game with [HINATA Go](/en/go/) on your phone, without a card reader. The methods with HINATA IO use [wireless swipe](/en/io/remote), which can be used together with a card reader.
 
 ## SEGA Games
 
-::: warning ⚠️ Compatibility Notice for SDHD 2.55 (CHUNITHM Mate Plus) and Future Versions
-Due to major changes SEGA made to `amdaemon` in **SDHD 2.55 (CHUNITHM Mate Plus)**, please note the following issues:
+There are two methods:
 
-- **Compatible card prefix restriction**: Under SDHD 2.55, the game locally rejects compatible cards whose card number does not start with `0` or `3` (meaning unofficial cards starting with `1`, `2`, `4`, `5`, `6`, `7`, `8`, or `9` cannot be used). If you have such cards, you can try using [HINATA Go - Write to Card](/en/go/features/write-card) to rewrite the card number so that it starts with `0`.
-- **Card reading mode recommendation**: SDHD 2.55 players should use **Serial mode** for now (via [HINATA Client](/en/game-setting/sega/hinata-client/) or [Manual Serial Configuration](/en/game-setting/sega/manual/serial/)). Using **HINATA IO (AimeIO)** may fail to scan `Amusement IC` cards. However, using Serial mode may cause some servers to scan `Amusement IC` card numbers as starting with `0008`.
-- **Future outlook & server coordination**: In the foreseeable future, **SDEZ** and **SDDT** are also expected to adopt the same changes. Solutions are currently being coordinated with several major servers so that in the future, regardless of the card reading mode used, those servers can return the correct `Amusement IC` card number without needing to connect to SEGA's official AimeDB. See [SEGA FAQ](/en/game-setting/sega/qa) for details.
-:::
+- **HINATA IO**: `hinata.dll` on the game PC passes cards to the game. Depending on what starts your game, see [Use on srs](/en/io/srs) or [Use on segatools](/en/io/segatools).
+- **Serial mode**: the game talks directly to the card reader over the official SEGA serial protocol, without srs, segatools, or HINATA IO in between. You only have to turn off the emulated card reader in srs or segatools, see [Serial Mode](/en/game-setting/sega/manual/serial/).
 
-<HCard title="🚀 One-click SEGA Game Configuration" link="sega/hinata-client/" cols="1">
-  Use HINATA Client to configure SEGA games.<br>
-  Supports HINATA AimeIO and the official SEGA serial protocol.
-</HCard>
+On segatools, [HINATA Client](/en/game-setting/sega/hinata-client/) can configure both methods in a graphical interface, so you do not have to edit files.
 
-<HCard title="🪝 Manual AimeIO Configuration" link="sega/manual/aimeio/" cols="2">
-  Manually configure SEGA games with HINATA AimeIO.
-</HCard>
-<HCard title="🔌 Manual Serial Configuration" link="sega/manual/serial/" cols="2">
-  Manually configure SEGA games with the official SEGA serial protocol.
-</HCard>
+### How the Two Methods Differ
 
-## KONAMI Games
+| | HINATA IO | Serial mode |
+| :--- | :--- | :--- |
+| Needs a card reader | No | Yes |
+| Windows serial port setup | Not needed | The COM port of the reader must match that of the game |
+| Plugging and unplugging the reader in-game | Supported | Not supported |
+| Works together with the scan key | Yes | No |
+| Card number of `Amusement IC` | Read directly from the card on segatools, returned by the server on srs | Returned by the server. Servers without AimeDB access return an incorrect number starting with `0008` |
+| If the reader is not connected | The game runs normally | The game disconnects from the network |
+| Logging in to official SEGA servers with `Amusement IC` | Yes on srs, no on segatools | Yes |
 
-<HCard title="Connect KONAMI Games" link="konami/" cols="1">
-  KONAMI games can also use the HINATA card reader.
-</HCard>
+Use HINATA IO unless you have special requirements. SDHD 2.55 is different, see the [notice](/en/notice).
 
-## Bandai Namco Games
-
-<HCard title="Connect Bandai Namco Games" link="bandai-namco/" cols="1">
-  Connect Bandai Namco games using the native protocol, or use the HINATA plugin for Taiko no Tatsujin.
-</HCard>
+After the configuration, you can [test the card reader in-game](/en/game-setting/sega/in_game_test). For problems, see the [FAQ](/en/game-setting/sega/qa).

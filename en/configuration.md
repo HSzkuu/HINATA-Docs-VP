@@ -1,39 +1,25 @@
-# Manage HINATA Card Reader
+# Settings & Firmware
 
-If you need to change card reader settings, check device status, or update firmware, start here.
+This page explains how to change the settings of the HINATA card reader and how to update its firmware. You do not need these tools for everyday use.
 
-Most card reader management operations will be completed via **HINATA Go**. HINATA Go is a multi-platform NFC card tool that supports card information viewing and card reader emulation; when it runs on platforms that support connecting to a physical card reader, it can directly connect to the HINATA reader to change device settings.
+| System | Change settings | Update firmware |
+| :--- | :--- | :--- |
+| Windows | HINATA Go on the web | [HINATA Client](#windows) |
+| macOS, Linux, ChromeOS | HINATA Go on the web | [HINATA Go on the web](#other-systems) |
+| Android | HINATA Go app | [HINATA Go app](#other-systems) |
+| iPad with an M-series chip | HINATA Go app 2.13.0 or later | Use one of the systems above |
 
-On Windows, card reader settings can still be modified through the HINATA Go web version; however, firmware updates require the use of **HINATA Client**.
+On an iPad, enable HINATA Go under Settings → Privacy & Security → Drivers before first use.
 
-## What You Can Do
+## Change Settings
 
-- Check card reader connection status and firmware version
-- Change card reader settings, such as working mode, card reading limits, etc.
-- Update card reader firmware for new features and stability improvements
-- Check if the card reader is working properly before connecting to a game or third-party ecosystem
-
-## Which Tool Should You Use?
-
-If you just want to modify the card reader settings or check the device status, please use the **HINATA Go Web Version** or **HINATA Go App**.
-
-- Windows / macOS / Linux / ChromeOS can use the HINATA Go web version
-- Android can use the HINATA Go App
-
-If you want to update the firmware, you need to choose the method based on your current device:
-
-- Android / macOS / Linux / ChromeOS can update using HINATA Go
-- Windows needs to update using HINATA Client
-
-If you are just using the card reader to play games, you usually do not need to open these tools every time; you only need to open them during first use, when changing settings, updating firmware, or troubleshooting issues.
-
-## Connect to Card Reader using HINATA Go
+### 1. Open HINATA Go
 
 <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 16px 0;">
   <a href="https://play.google.com/store/apps/details?id=moe.neri.hinatago&hl=zh" target="_blank" rel="noopener noreferrer">
     <img src="/assets/get-it-on-google-play.svg" alt="Get it on Google Play" style="height: 40px;" />
   </a>
-  <a href="https://github.com/nerimoe/hinata_go/releases" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/Project-HINATA/hinata_go/releases/latest" target="_blank" rel="noopener noreferrer">
     <img src="/assets/download-on-android.svg" alt="Download APK for Android" style="height: 40px;" />
   </a>
   <a href="https://go.neri.moe" target="_blank" rel="noopener noreferrer">
@@ -41,20 +27,35 @@ If you are just using the card reader to play games, you usually do not need to 
   </a>
 </div>
 
-## Connect the Card Reader
+### 2. Connect the Card Reader
 
-Use a data cable to connect your device to the HINATA card reader so that HINATA Go can access it.
-
-## Enter Card Reader Details
-
-After connecting, tap this bar at the bottom of the screen to enter the details page:
+Connect the card reader with a data cable, then tap the device bar at the bottom of the screen to open its details page:
 
 ![hinata-device](assets/hinata-device.jpg)
 
-The details page is shown below. You can change settings, update firmware, or check the HINATA card reader status here.
+### 3. Change the Settings
+
+On the details page, you can check the status of the card reader and change settings such as the working mode and card reading limits:
 
 ![hinata-configuration](assets/hinata-configuration.jpg)
 
-## Update Firmware using HINATA Client
+## Update the Firmware
 
-If you are using Windows, please refer to the [Firmware Update](/en/update/) page to update the card reader firmware using HINATA Client.
+Firmware updates bring new features and stability improvements.
+
+### Windows
+
+Browsers on Windows cannot update the firmware. Use HINATA Client instead.
+
+1. Download HINATA Client from the [Download Center](/en/downloads#hinata-client), run the installer, and follow the prompts.
+2. Connect the card reader and open HINATA Client.
+3. Click **Firmware Update** in the sidebar and update from that page.
+
+### Other Systems
+
+This applies to macOS, Linux, ChromeOS, and Android. The card reader must have firmware version `2025040400` or later. On Linux, [set up the udev rule](/en/integration/hid-protocol/#_1-2-linux-udev-rule) first.
+
+1. Connect the card reader as described in [Change Settings](#change-settings) and open its details page. A red dot on the device bar means that new firmware is available.
+2. Open the **Firmware Update** page and choose an update channel. `Stable` is the release version, and `Canary` is the test version.
+3. Tap **Install Firmware** and wait for the update to finish. Do not disconnect the card reader during the update.
+4. After the update, HINATA Go reconnects to the card reader automatically.

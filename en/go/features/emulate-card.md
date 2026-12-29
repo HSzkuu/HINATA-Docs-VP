@@ -43,7 +43,7 @@ iPhone background reading mainly handles links; text and other content need an N
 | :--- | :--- |
 | Reader | A connected HINATA / HINATA Lite card reader (USB, or WebHID in the browser) |
 | Platform | Not available on iOS, which cannot drive a reader; the Android app and the web version (WebHID) are supported |
-| Firmware | Reader firmware with emulation support. Older firmware reports an emulation failure, so [update the firmware](/en/update/) first |
+| Firmware | Reader firmware with emulation support. Older firmware reports an emulation failure, so [update the firmware](/en/configuration#update-the-firmware) first |
 | Card | A **saved** card of one of the supported types above |
 | Version | HINATA Go 2.8.0 or later |
 
@@ -97,4 +97,4 @@ Two warnings in the dialog explain how the emulated card differs from the real o
 | This card was not fully read, so the emulation is incomplete: blocks that were not read return zeros | Scan the card again and keep it on the reader until reading finishes, so every block is saved |
 | A reader's challenge (MAC, MAC_A) cannot be answered, so readers that authenticate the card reject it | A limit of Lite / Lite-S cards that shows up in the emulation dialog as expected; a reader that verifies the MAC cannot use an emulated card |
 | The reader was disconnected | Emulation ends with the reader. Reconnect the reader and start again |
-| Emulation failed. Check that the reader firmware supports emulation | The firmware lacks emulation support. [Update the firmware](/en/update/) and retry |
+| Emulation failed. Check that the reader firmware supports emulation | The firmware lacks emulation support. [Update the firmware](/en/configuration#update-the-firmware) and retry |

@@ -7,8 +7,18 @@ export const en = defineConfig({
 
   themeConfig: {
     nav: [
+      {
+        text: 'Products',
+        items: [
+          { text: 'HINATA Card Reader', link: '/en/usage' },
+          { text: 'HINATA Go', link: '/en/go/' },
+          { text: 'HINATA IO', link: '/en/io/' }
+        ]
+      },
+      { text: 'Configure Games', link: '/en/game-setting/' },
+      { text: 'Downloads', link: '/en/downloads' },
+      { text: 'Notices', link: '/en/notice' },
       { text: 'What\'s New<span class="whats-new-dot" aria-hidden="true"></span>', link: '/en/whats-new' },
-      { text: 'Download Center', link: '/en/downloads' },
       { text: 'Purchase & Support', link: '/en/purchase_contact' },
       {
         text: 'Videos',
@@ -21,96 +31,84 @@ export const en = defineConfig({
     ],
 
     sidebar: [
-      { text: "What's New", link: '/en/whats-new' },
       {
-        text: 'Quick Start',
+        text: 'Start',
         collapsed: false,
         items: [
-          { text: 'Contents', link: '/en/guide' },
-          { text: 'Usage', link: '/en/usage' },
-          { text: 'Download Center', link: '/en/downloads' }
+          { text: 'Notices', link: '/en/notice' },
+          { text: 'Download Center', link: '/en/downloads' },
+          { text: 'What\'s New', link: '/en/whats-new' }
         ]
-        
       },
       {
         text: 'Configure Games',
         collapsed: false,
         items: [
-              { text: 'Contents', link: '/en/game-setting/' },
-              {
-                text: 'SEGA Games',
-                collapsed: true,
-                items: [
-                  { text: 'GUI Configuration (Recommended)', 
-                    collapsed: false,
-                    items: [
-                      { text: 'Configuration Instructions', link:'/en/game-setting/sega/hinata-client/' },
-                      { text: 'Advanced Settings', link: '/en/game-setting/sega/hinata-client/advanced' }
-                    ]
-                  },
-                  { text: 'Manual Configuration', 
-                    collapsed: true,
-                    items: [
-                      { text: 'Configuration Instructions', link:'/en/game-setting/sega/manual/'},
-                      { text: 'Official Serial Protocol', 
-                        collapsed: true,
-                        items: [
-                          { text: 'Usage Instructions', link: '/en/game-setting/sega/manual/serial/'},
-                          { text: 'Modify Required Game Port', link: '/en/game-setting/sega/manual/serial/com_port'}
-                        ]
-                      },
-                      { text: 'AimeIO',
-                        collapsed: true,
-                        items: [
-                          { text: 'Usage Instructions', link: '/en/game-setting/sega/manual/aimeio/' },
-                          { text: 'Extension Features', link: '/en/game-setting/sega/manual/aimeio/extension' }
-                        ] 
-                      },
-                    ] 
-                  },
-                  { text: 'In-Game Card Reader Test', link: '/en/game-setting/sega/in_game_test' },
-                  { text: 'FAQ', link: '/en/game-setting/sega/qa' },
-                  { text: 'Connect to KDX', link: '/en/kdx' }
-                ]
-
-              },
-              { text: 'KONAMI Games', link: '/en/game-setting/konami/' },
-              { text: 'Bandai Namco Games', link: '/en/game-setting/bandai-namco/' }
-            ]
-        },
-        { text: 'HINATA Go', 
-          collapsed: false,
-          items: [
-            { text: 'Get Started', link: '/en/go/' },
-            { text: 'Features', 
-              collapsed: true,
-              items: [
-                { text: 'Read Card Information', link: '/en/go/features/read-card-info' },
-                { text: 'Connect to Arcade Games as a Card Reader', link: '/en/go/features/game-connection' },
-                { text: 'Card Management', link: '/en/go/features/cards' },
-                { text: 'Write to Card', link: '/en/go/features/write-card' },
-                { text: 'Emulate a Card', link: '/en/go/features/emulate-card' }
-              ]
-            },
-          ]
-        },
-        {
-            text: 'Device Management',
+          { text: 'Choose a Method', link: '/en/game-setting/' },
+          {
+            text: 'SEGA',
             collapsed: false,
             items: [
-              { text: 'Manage HINATA Card Reader', link: '/en/configuration' },
-              { text: 'Firmware Update', link: '/en/update/' }
+              { text: 'srs + HINATA IO', link: '/en/io/srs' },
+              { text: 'segatools + HINATA IO', link: '/en/io/segatools' },
+              { text: 'Serial Mode', link: '/en/game-setting/sega/manual/serial/' },
+              { text: 'Change the Game\'s Port Number', link: '/en/game-setting/sega/manual/serial/com_port' },
+              { text: 'HINATA Client', link: '/en/game-setting/sega/hinata-client/' },
+              { text: 'HINATA Client Advanced Settings', link: '/en/game-setting/sega/hinata-client/advanced' },
+              { text: 'In-Game Card Reader Test', link: '/en/game-setting/sega/in_game_test' }
             ]
-        },
-        { text: 'Ecosystem',
-          collapsed: true,
-          items: [
-            { text: 'PN532 Passthrough Ecosystem', link: '/en/integration/pn532/' },
-            { text: 'Rust HINATA Library', link: '/en/integration/rustlib/' },
-            { text: 'HID Communication Protocol', link: '/en/integration/hid-protocol/' }
-          ]
-        },
-      { text: 'Purchase & Support', link: '/en/purchase_contact' }
+          },
+          { text: 'KONAMI', link: '/en/game-setting/konami/' },
+          { text: 'Bandai Namco', link: '/en/game-setting/bandai-namco/' }
+        ]
+      },
+      {
+        text: 'HINATA Card Reader',
+        collapsed: false,
+        items: [
+          { text: 'Usage', link: '/en/usage' },
+          { text: 'Settings & Firmware', link: '/en/configuration' },
+          { text: 'Connect to Kanade DX', link: '/en/kdx' },
+          { text: 'Purchase & Support', link: '/en/purchase_contact' }
+        ]
+      },
+      {
+        text: 'HINATA Go',
+        collapsed: false,
+        items: [
+          { text: 'Get Started', link: '/en/go/' },
+          { text: 'Read Card Information', link: '/en/go/features/read-card-info' },
+          { text: 'Connect to a Game', link: '/en/go/features/game-connection' },
+          { text: 'Card Management', link: '/en/go/features/cards' },
+          { text: 'Write to Card', link: '/en/go/features/write-card' },
+          { text: 'Emulate a Card', link: '/en/go/features/emulate-card' }
+        ]
+      },
+      {
+        text: 'HINATA IO',
+        collapsed: false,
+        items: [
+          { text: 'Overview', link: '/en/io/' },
+          { text: 'Wireless Swipe', link: '/en/io/remote' }
+        ]
+      },
+      {
+        text: 'Troubleshooting',
+        collapsed: false,
+        items: [
+          { text: 'FAQ', link: '/en/game-setting/sega/qa' }
+        ]
+      },
+      {
+        text: 'Developers',
+        link: '/en/integration/',
+        collapsed: true,
+        items: [
+          { text: 'PN532 Passthrough', link: '/en/integration/pn532/' },
+          { text: 'Rust Library', link: '/en/integration/rustlib/' },
+          { text: 'HID Protocol', link: '/en/integration/hid-protocol/' }
+        ]
+      }
     ],
 
     docFooter: {

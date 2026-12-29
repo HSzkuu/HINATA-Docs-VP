@@ -22,7 +22,7 @@ For future use, please **make sure** to test the card reader before using it for
 ::: warning ⚠️ HINATA Lite users: update your reader and HINATA IO
 HINATA Lite previously required a copper foil sticker when reading some compatible cards. The new scanning process resolves this issue in software, so the sticker is no longer needed after updating.
 
-[Update the reader to the latest firmware](/en/update/) and install the latest HINATA IO from the [Download Center](/en/downloads). HINATA Lite units shipped on or after August 15, 2026 will no longer include a copper foil sticker because it is no longer necessary.
+[Update the reader to the latest firmware](/en/configuration#update-the-firmware) and install the latest HINATA IO from the [Download Center](/en/downloads). HINATA Lite units shipped on or after August 15, 2026 will no longer include a copper foil sticker because it is no longer necessary.
 :::
 
 ## (Optional) Write Aime Access Code to the Provided Blank Card
