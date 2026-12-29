@@ -1,45 +1,24 @@
-# 读卡器模式
+# 连接游戏
 
-## segatools（HINATA IO）
+HINATA Go 可以把卡片发送到游戏。先为游戏添加一个实例（Instance），再把卡片发给它。
 
-> **以下配置均以 HINATA 公共刷卡服务器 ( `aime-ws.neri.moe` ) 为例，请确保你的网络环境可以正常访问 Cloudflare 的服务**
+| 实例类型 | 用于 | 连接方式 |
+| :--- | :--- | :--- |
+| HINATA IO | srs、segatools、TAL 上的 SEGA 游戏与《太鼓之达人》 | 经中继 |
+| SpiceAPI | spicetools 上的 KONAMI 游戏 | 直接连接，TCP 或 WebSocket |
 
-1. 首先在你的游戏部署 [HINATA IO](/game-setting/sega/hinata-client/) ，然后配置远程刷卡服务器，使用文本直接编辑或使用 HINATA Client 图形化编辑均可
-    ```ini
-    [aime]
-    enable=1
+## HINATA IO
 
-    [aimeio]
-    path=hinata.dll
-    serverUrl=wss://aime-ws.neri.moe/REPLACEME
-    ```
-    ![hc-aimeio-advanced](../../game-setting/sega/hinata-client/assets/aimeio-advanced.png)
+游戏电脑上安装 HINATA IO，再让它和 HINATA Go 连到同一个中继房间。两边的设置步骤见[无线刷卡](/io/remote)，完成后按下文[发送卡号到游戏](#发送卡号到游戏)。
 
-    **将 `REPLACEME` 替换为你自定义的一串英文字符串，并确保够唯一，否则可能会和他人重复**
-2. [下载最新版本的 HINATA Go](/go/index.md#下载)，安装并打开
-3. 在软件内添加一个 Instance，名称自定义，URL 则配置为 `https://aime-ws.neri.moe/REPLACEME`，如图所示：![instance](assets/instance.jpg)
+## SpiceAPI
 
-4. 打开游戏开始玩？！
+1. 打开 `spicecfg.exe`，找到 SpiceAPI 的配置项，设置端口。密码可以留空。
+2. 在 HINATA Go 中添加一个 SpiceAPI 实例。用 TCP 连接时地址写成 `<电脑 IP>:<端口>`，例如 `192.168.0.114:1145`，不带 `http://`；也可以选择 WebSocket。设置了密码时填写相同的密码。
 
-## TAL（HINATA IO）
+SpiceAPI 没有公共中继，手机与电脑需要在同一个局域网内，或自行转发端口。
 
-1. 参考[对应配置说明](/game-setting/bandai-namco/)将 `hinata.dll` 放入 `\Executable\Release\plugins\hinata.dll`，并在 `config.toml` 的 `[emulation]` 下开启 `card_reader = true`。
-2. 在游戏主程序同级目录的 `hinata.ini` 中配置：
-   ```ini
-   [hinata]
-   serverUrl=wss://aime-ws.neri.moe/REPLACEME
-   ; 如需端到端加密，可取消下行注释并设置密码
-   ; remotePassword=你的密码
-   ```
-3. 在 HINATA Go 内添加一个 Instance，URL 配置为 `https://aime-ws.neri.moe/REPLACEME`（若设置了 `remotePassword`，需填写相同密码）。
-
-## spicetools（SpiceAPI）
-
-### SpiceAPI
-> **⚠️ 目前尚未搭建SpiceAPI的转发服，所以只能局域网使用，当然你也可以使用cloudflared自行转发**
-1. 打开 `spicecfg.exe`
-2. 找到 spiceapi 的配置项，设置port，密码留空
-3. 在 HINATA Go 内添加一个Instance，URL配置为 `你电脑IP:Spice监听端口`，例如 `192.168.0.114:1145`，不需要带 `http://`
+可以发送的卡片是 FeliCa 的 IDm，或以 `E004` 开头的 ISO15693 UID。
 
 ## 发送卡号到游戏
 

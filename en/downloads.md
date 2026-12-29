@@ -1,10 +1,10 @@
 # Download Center
 
-Here you can find all the download links and web tools included in this documentation.
+Here you can find all the download links and web tools included in this documentation. If you are not sure which one you need, see [Configure Games](/en/game-setting/) first.
 
 ## HINATA Client
 
-HINATA Client is a Windows desktop tool that helps deploy HINATA AimeIO or serial configurations quickly. See [Configure SEGA Games Using HINATA Client](/en/game-setting/sega/hinata-client/) for detailed instructions.
+HINATA Client is a Windows desktop tool that helps deploy HINATA IO or serial configurations quickly. See [Configure SEGA Games Using HINATA Client](/en/game-setting/sega/hinata-client/) for detailed instructions.
 
 <Links
   :grid="2"
@@ -33,7 +33,7 @@ HINATA Go is a cross-platform NFC card tool for viewing and managing cards, writ
   <a href="https://play.google.com/store/apps/details?id=moe.neri.hinatago&hl=zh" target="_blank" rel="noopener noreferrer">
     <img src="/assets/get-it-on-google-play.svg" alt="Get it on Google Play" style="height: 40px;" class="no-zoom" />
   </a>
-  <a href="https://github.com/nerimoe/hinata_go/releases" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/Project-HINATA/hinata_go/releases/latest" target="_blank" rel="noopener noreferrer">
     <img src="/assets/download-on-android.svg" alt="Download APK for Android" style="height: 40px;" class="no-zoom" />
   </a>
   <a href="https://go.neri.moe" target="_blank" rel="noopener noreferrer">
@@ -41,33 +41,35 @@ HINATA Go is a cross-platform NFC card tool for viewing and managing cards, writ
   </a>
 </div>
 
-## Files and Links for SEGA Games
+## HINATA IO
 
-### AimeIO DLL
-
-The HINATA AimeIO DLL lets compatible SEGA games use a HINATA card reader through Segatools. See the [AimeIO configuration guide](/en/game-setting/sega/manual/aimeio/) for details.
+HINATA IO is `hinata.dll` for the game PC. The same file is a plugin for srs, an `aimeio` DLL for segatools, and can be loaded by TAL for Taiko no Tatsujin. For how to use it, see the [HINATA IO overview](/en/io/). For Taiko no Tatsujin, see the [Bandai Namco game configuration guide](/en/game-setting/bandai-namco/) for where to put it and how to configure it.
 
 <Links
   :grid="2"
   :items="[
     {
       name: 'hinata.dll Mainland China Download',
-      desc: 'HINATA AimeIO DLL',
+      desc: 'HINATA IO (64-bit)',
       link: 'https://gitee.com/nerimoe/hinata-pub/raw/master/hinata.dll',
       linkText: 'Download Now'
     },
     {
       name: 'hinata.dll Global Download',
-      desc: 'HINATA AimeIO DLL',
-      link: 'https://github.com/nerimoe/hinata-neo-pub/raw/refs/heads/master/hinata.dll',
+      desc: 'HINATA IO (64-bit)',
+      link: 'https://github.com/Project-HINATA/hinata-neo-pub/releases/latest/download/hinata.dll',
       linkText: 'Download Now'
     }
   ]"
 />
 
+For the 32-bit version and earlier versions, see [Releases](https://github.com/Project-HINATA/hinata-neo-pub/releases).
+
+## Files and Links for SEGA Games
+
 ### Supported Segatools (banafix)
 
-If you are not using `fufubot_segatools`, download supported Segatools here to support some Banapass-compatible cards. See the [AimeIO configuration guide](/en/game-setting/sega/manual/aimeio/) for usage instructions.
+If you are not using `fufubot_segatools`, download supported Segatools here to support some Banapass-compatible cards. See [Use HINATA IO on segatools](/en/io/segatools) for usage instructions.
 
 <Links
   :items="[
@@ -79,9 +81,9 @@ If you are not using `fufubot_segatools`, download supported Segatools here to s
   ]"
 />
 
-### Remote Card Swiping Service Webpage
+### Wireless Swipe Web Page
 
-AimeIO Sender works with the AimeIO extension to swipe remotely by entering an Access Code on the webpage. See [AimeIO Extension Features](/en/game-setting/sega/manual/aimeio/extension) for details.
+AimeIO Sender is a web page for wireless swipe with HINATA IO: enter an Access Code on the page to swipe a card. See [Wireless Swipe](/en/io/remote) for details.
 
 <Links
   :items="[
@@ -89,28 +91,6 @@ AimeIO Sender works with the AimeIO extension to swipe remotely by entering an A
       name: 'AimeIO Sender',
       link: 'https://aime-portal.neri.moe/',
       linkText: 'Click to Visit'
-    }
-  ]"
-/>
-
-## Files for Bandai Namco Games
-
-### HINATA Plugin (Taiko no Tatsujin)
-
-Taiko no Tatsujin uses the same 64-bit `hinata.dll` as SEGA AimeIO, loaded through TAL. See the [Bandai Namco game configuration guide](/en/game-setting/bandai-namco/) for the plugin location and `hinata.ini` settings.
-
-<Links
-  :grid="2"
-  :items="[
-    {
-      name: 'hinata.dll Mainland China Download',
-      link: 'https://gitee.com/nerimoe/hinata-pub/raw/master/hinata.dll',
-      linkText: 'Download Now'
-    },
-    {
-      name: 'hinata.dll Global Download',
-      link: 'https://github.com/nerimoe/hinata-neo-pub/raw/refs/heads/master/hinata.dll',
-      linkText: 'Download Now'
     }
   ]"
 />

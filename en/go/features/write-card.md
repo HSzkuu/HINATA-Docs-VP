@@ -48,16 +48,14 @@ Regardless of the write mode chosen, writing **does not alter the card's origina
 
 ### Step 1: Prepare the Access Code
 
-Writing requires a valid 20-digit Access Code (usually a **20-digit number not starting with 3**; to ensure compatibility with SDHD 2.55 and upcoming SEGA games, using a 20-digit number **starting with 0** is recommended). You can prepare this card in HINATA Go in any of the following ways:
+Writing requires a valid 20-digit Access Code, see [Card Number Rules](/en/go/features/cards#card-number-rules). For compatibility with SDHD 2.55 and later SEGA games, we recommend an Aime number **starting with 0**. You can prepare this card in HINATA Go in any of the following ways:
 
 1. **Saved Cards**: If the card is already saved in Favorites or a folder, proceed directly to the next step.
 2. **Scan History**: If you have scanned the card before, locate it from scan history.
 3. **Add Manually**: Go to the **Cards** page, tap **Add Card** in the bottom right corner, enter a custom name and the 20-digit Access Code, then save.
 
-::: warning ⚠️ Card Prefix Requirement for SDHD 2.55 and Future SEGA Games
-Due to major changes SEGA made to `amdaemon` in **SDHD 2.55 (CHUNITHM Mate Plus)** (and **SDEZ** and **SDDT** are also expected to adopt this change in the foreseeable future), the game locally rejects compatible cards whose card number does not start with `0` or `3` (meaning unofficial cards starting with `1`, `2`, `4`, `5`, `6`, `7`, `8`, or `9` cannot be used).
-
-We recommend writing a card number **starting with `0`** for new cards; if you already have a rewritable compatible card with another prefix, you can also use this feature to rewrite its card number to start with `0`. See [SEGA FAQ](/en/game-setting/sega/qa) for details.
+::: warning
+If you play SDHD 2.55 (CHUNITHM), read the [notice](/en/notice) first.
 :::
 
 ### Step 2: Open Card Details and Tap Write

@@ -1,35 +1,47 @@
-# 将 HINATA 连接到游戏
+# 配置游戏
+
+本页按游戏厂商列出刷卡的方式。选定一种后进入对应页面，按步骤完成配置。
+
+第一次使用 HINATA 读卡器时，请先[连接并测试读卡器](/usage)。
+
+::: warning
+使用 SDHD 2.55（CHUNITHM）的玩家请先阅读[公告](/notice)。
+:::
+
+| 游戏 | 方式 | 读卡器 | 只用手机 |
+| :--- | :--- | :--- | :--- |
+| SEGA | [srs + HINATA IO](/io/srs) | ✓ | ✓ |
+| SEGA | [segatools + HINATA IO](/io/segatools) | ✓ | ✓ |
+| SEGA | [串口模式](/game-setting/sega/manual/serial/) | ✓ | ✗ |
+| KONAMI | [读卡器的 CardIO](/game-setting/konami/) | ✓ | ✗ |
+| KONAMI | [HINATA Go 发送到 SpiceAPI](/go/features/game-connection#spiceapi) | ✗ | ✓ |
+| 太鼓之达人 | [TAL + HINATA IO](/game-setting/bandai-namco/#hinata-io-太鼓之达人) | ✓ | ✓ |
+| Bandai Namco | [原生协议](/game-setting/bandai-namco/) | ✓ | ✗ |
+
+- **读卡器**：用接在游戏电脑上的 HINATA 读卡器刷实体卡。
+- **只用手机**：用手机上的 [HINATA Go](/go/) 把卡片发送到游戏，不需要读卡器。使用 HINATA IO 的方式都经[无线刷卡](/io/remote)，可以与读卡器同时使用。
 
 ## SEGA 游戏
 
-::: warning ⚠️ SDHD 2.55（CHUNITHM Mate Plus）及后续版本兼容性说明
-由于 SEGA 在 **SDHD 2.55（CHUNITHM Mate Plus）** 下对 `amdaemon` 进行了较大改动，当前请注意以下问题：
+有两种方式：
 
-- **兼容卡卡号限制**：在 SDHD 2.55 下，游戏本地会拒绝卡号不以 `0` 或 `3` 开头的兼容卡（即卡号以 `1`、`2`、`4`、`5`、`6`、`7`、`8`、`9` 开头的非官方卡片均无法使用）。如果你持有这类卡片，可以尝试使用 [HINATA Go 写入卡片](/go/features/write-card) 将卡号修改为以 `0` 开头。
-- **读卡模式建议**：使用 SDHD 2.55 的玩家请先使用 **串口模式**（可通过 [HINATA Client 配置](/game-setting/sega/hinata-client/) 或 [手动配置串口](/game-setting/sega/manual/serial/)）。使用 **HINATA IO（AimeIO）** 可能会出现无法扫描 `Amusement IC` 的情况；但使用串口模式时，部分服务器可能会将 `Amusement IC` 的卡号扫描为 `0008` 开头。
-- **后续版本与服务端进展**：在可预见的将来，**SDEZ** 与 **SDDT** 预计也会同步以上改动。目前正在与部分主流服务器协商解决方案，以确保今后无论使用任何读卡模式，这些服务器都可以在无需连接 SEGA 官方 AimeDB 的情况下返回正确的 `Amusement IC` 卡号。更多说明请参阅 [SEGA 常见问题](/game-setting/sega/qa)。
-:::
+- **HINATA IO**：由装在游戏电脑上的 `hinata.dll` 把卡片交给游戏。按游戏用什么启动，选择[在 srs 上使用](/io/srs)或[在 segatools 上使用](/io/segatools)。
+- **串口模式**：游戏通过 SEGA 官方串口协议直接与读卡器通信，不经过 srs、segatools 或 HINATA IO。只需要在 srs 或 segatools 中关闭模拟的读卡器，见[串口模式](/game-setting/sega/manual/serial/)。
 
-<HCard title="🚀 一键配置 SEGA 游戏" link="sega/hinata-client/" cols="1">
-  使用 HINATA Client 配置 SEGA 游戏<br>
-  支持 HINATA AimeIO 或 SEGA 官方串口协议
-</HCard>
+使用 segatools 时，可以用 [HINATA Client](/game-setting/sega/hinata-client/) 的图形界面完成这两种方式的配置，代替手动修改文件。
 
-<HCard title="🪝 AimeIO 手动配置" link="sega/manual/aimeio/" cols="2">
-  手动使用 HINATA AimeIO 配置 SEGA 游戏
-</HCard>
-<HCard title="🔌 串口 手动配置" link="sega/manual/serial/" cols="2">
-  手动使用 SEGA 官方串口协议 配置 SEGA 游戏
-</HCard>
+### 两种方式的区别
 
-## KONAMI 游戏
+| | HINATA IO | 串口模式 |
+| :--- | :--- | :--- |
+| 需要读卡器 | 否 | 是 |
+| Windows 串口设置 | 不需要 | 需要让读卡器与游戏的 COM 口一致 |
+| 游戏中插拔读卡器 | 支持 | 不支持 |
+| 与刷卡键共存 | 可以 | 不可以 |
+| `Amusement IC` 的卡号 | segatools 上直接从卡片读取，srs 上由服务器返回 | 由服务器返回。未接入 AimeDB 的服务器会返回 `0008` 开头的错误卡号 |
+| 读卡器没有连上时 | 游戏照常运行 | 游戏断开网络 |
+| 用 `Amusement IC` 登录 SEGA 官服 | srs 上可以，segatools 上不可以 | 可以 |
 
-<HCard title="连接 KONAMI 游戏" link="konami/" cols="1">
-  KONAMI 游戏也可以用 HINATA 读卡器
-</HCard>
+没有特殊需求时使用 HINATA IO。SDHD 2.55 的情况不同，见[公告](/notice)。
 
-## Bandai Namco 游戏
-
-<HCard title="连接 Bandai Namco 游戏" link="bandai-namco/" cols="1">
-  使用原生协议连接 Bandai Namco 游戏，或使用 HINATA 插件连接《太鼓之达人》
-</HCard>
+配置完成后可以[在游戏内测试读卡器](/game-setting/sega/in_game_test)。遇到问题见[常见问题](/game-setting/sega/qa)。

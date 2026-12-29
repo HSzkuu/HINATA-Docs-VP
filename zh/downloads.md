@@ -1,13 +1,10 @@
 # 下载中心
 
-这里可以找到所有本使用文档内包含的下载链接及网页工具。
-::: warning 
-## 来这里前请先确保你已经看过文档内的其他内容了
-:::
+这里可以找到所有本使用文档内包含的下载链接及网页工具。不确定需要哪一个时，请先看[配置游戏](/game-setting/)。
 
 ## HINATA Client
 
-HINATA Client 是用于 Windows 的桌面工具，可以帮助你快速部署 HINATA AimeIO 或串口配置。详细用法请参阅[使用 HINATA Client 配置 SEGA 游戏](/game-setting/sega/hinata-client/)。
+HINATA Client 是用于 Windows 的桌面工具，可以帮助你快速部署 HINATA IO 或串口配置。详细用法请参阅[使用 HINATA Client 配置 SEGA 游戏](/game-setting/sega/hinata-client/)。
 
 <Links
   :grid="2"
@@ -36,7 +33,7 @@ HINATA Go 是一款多平台 NFC 卡片工具，支持卡片信息查看、卡�
   <a href="https://play.google.com/store/apps/details?id=moe.neri.hinatago&hl=zh" target="_blank" rel="noopener noreferrer">
     <img src="/assets/get-it-on-google-play.svg" alt="Get it on Google Play" style="height: 40px;" class="no-zoom" />
   </a>
-  <a href="https://github.com/nerimoe/hinata_go/releases" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/Project-HINATA/hinata_go/releases/latest" target="_blank" rel="noopener noreferrer">
     <img src="/assets/download-on-android.svg" alt="Download APK for Android" style="height: 40px;" class="no-zoom" />
   </a>
   <a href="https://go.neri.moe" target="_blank" rel="noopener noreferrer">
@@ -44,33 +41,35 @@ HINATA Go 是一款多平台 NFC 卡片工具，支持卡片信息查看、卡�
   </a>
 </div>
 
-## SEGA 游戏使用的文件及链接
+## HINATA IO
 
-### AimeIO DLL
-
-HINATA AimeIO DLL 用于让支持 Segatools 的 SEGA 游戏使用 HINATA 读卡器。详细配置请参阅[AimeIO 配置说明](/game-setting/sega/manual/aimeio/)。
+HINATA IO 是装在游戏电脑上的 `hinata.dll`。同一个文件既是 srs 的插件，也是 segatools 的 `aimeio` DLL，还可以由 TAL 加载用于《太鼓之达人》。各自的用法见 [HINATA IO 简介](/io/)，《太鼓之达人》的放置位置与配置见 [Bandai Namco 游戏配置说明](/game-setting/bandai-namco/)。
 
 <Links
   :grid="2"
   :items="[
     {
       name: 'hinata.dll 中国大陆下载',
-      desc: 'HINATA AimeIO DLL',
+      desc: 'HINATA IO（64 位）',
       link: 'https://gitee.com/nerimoe/hinata-pub/raw/master/hinata.dll',
       linkText: '立即下载'
     },
     {
       name: 'hinata.dll 国际下载',
-      desc: 'HINATA AimeIO DLL',
-      link: 'https://github.com/nerimoe/hinata-neo-pub/raw/refs/heads/master/hinata.dll',
+      desc: 'HINATA IO（64 位）',
+      link: 'https://github.com/Project-HINATA/hinata-neo-pub/releases/latest/download/hinata.dll',
       linkText: '立即下载'
     }
   ]"
 />
 
+32 位版本与各历史版本见 [Releases](https://github.com/Project-HINATA/hinata-neo-pub/releases)。
+
+## SEGA 游戏使用的文件及链接
+
 ### 受支持的 Segatools（banafix）
 
-如果你使用的不是 `fufubot_segatools`，可以从这里下载受支持的 Segatools，以支持读取部分 Banapass 兼容卡。具体使用方法请参阅[AimeIO 配置说明](/game-setting/sega/manual/aimeio/)。
+如果你使用的不是 `fufubot_segatools`，可以从这里下载受支持的 Segatools，以支持读取部分 Banapass 兼容卡。具体使用方法请参阅[在 segatools 上使用 HINATA IO](/io/segatools)。
 
 <Links
   :items="[
@@ -82,9 +81,9 @@ HINATA AimeIO DLL 用于让支持 Segatools 的 SEGA 游戏使用 HINATA 读卡�
   ]"
 />
 
-### 远程刷卡服务网页
+### 无线刷卡网页
 
-AimeIO Sender 用于配合 AimeIO 扩展功能，通过网页输入 Access Code 实现远程刷卡。详细说明请参阅[AimeIO 扩展功能](/game-setting/sega/manual/aimeio/extension)。
+AimeIO Sender 是配合 HINATA IO 无线刷卡使用的网页，在网页上输入 Access Code 即可刷卡。详细说明请参阅[无线刷卡](/io/remote)。
 
 <Links
   :items="[
@@ -92,28 +91,6 @@ AimeIO Sender 用于配合 AimeIO 扩展功能，通过网页输入 Access Code 
       name: 'AimeIO Sender',
       link: 'https://aime-portal.neri.moe/',
       linkText: '点击访问'
-    }
-  ]"
-/>
-
-## Bandai Namco 游戏使用的文件
-
-### HINATA 插件（太鼓之达人）
-
-《太鼓之达人》使用与 SEGA AimeIO 相同的 64 位 `hinata.dll`，由 TAL 加载。详细的插件放置位置及 `hinata.ini` 配置请参阅[Bandai Namco 游戏配置说明](/game-setting/bandai-namco/)。
-
-<Links
-  :grid="2"
-  :items="[
-    {
-      name: 'hinata.dll 中国大陆下载',
-      link: 'https://gitee.com/nerimoe/hinata-pub/raw/master/hinata.dll',
-      linkText: '立即下载'
-    },
-    {
-      name: 'hinata.dll 国际下载',
-      link: 'https://github.com/nerimoe/hinata-neo-pub/raw/refs/heads/master/hinata.dll',
-      linkText: '立即下载'
     }
   ]"
 />

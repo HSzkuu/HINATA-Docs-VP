@@ -9,12 +9,12 @@
 3. 进入后可以进行 **读卡测试** 以及 **LED 测试**
 
 ::: tip
-在关闭 Segatools 的 Aime hook 后，  
+使用串口模式时，  
 如果在该测试界面中 **上方两行软 / 硬件版本号均未显示任何内容**，  
 则表示游戏 **没有成功连接到读卡器**。
 :::
 
 ## 其他页面
 - [串口方式连接游戏](manual/serial/index.md)
-- [AimeIO 方式连接游戏](manual/aimeio/index.md)
-- [KONAMI 游戏设置](../konami/index.md)
+- [在 segatools 上使用 HINATA IO](/io/segatools)
+- [常见问题](/game-setting/sega/qa)

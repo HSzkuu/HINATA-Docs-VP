@@ -1,69 +1,100 @@
-# Frequently Asked Questions (SEGA)
----
+# FAQ
 
-**Q: Compatible cards are rejected or Amusement IC cards cannot be scanned in SDHD 2.55 (CHUNITHM Mate Plus)?**  
-**A:** Because SEGA made major changes to `amdaemon` in **SDHD 2.55 (CHUNITHM Mate Plus)**, the following issues occur:
+## Card Reader
 
-- **Compatible cards not starting with `0` or `3` are rejected**: Under SDHD 2.55, the game locally rejects compatible cards whose card number does not start with `0` or `3` (meaning unofficial cards starting with `1`, `2`, `4`, `5`, `6`, `7`, `8`, or `9` cannot be used). If you have such cards, you can try using [HINATA Go - Write to Card](/en/go/features/write-card) to rewrite the card number so that it starts with `0`.
-- **Reading mode & `0008` prefix issue**: SDHD 2.55 players should use **Serial mode** for now ([HINATA Client](hinata-client/index.md) or [Manual Serial Configuration](manual/serial/index.md)). Using **HINATA IO (AimeIO)** may fail to scan `Amusement IC` cards; however, using Serial mode may cause some servers to scan `Amusement IC` card numbers as starting with `0008`.
-- **Future versions & server coordination**: In the foreseeable future, **SDEZ** and **SDDT** are also expected to adopt the same changes. Solutions are currently being coordinated with several major servers so that in the future, regardless of the card reading mode used, those servers can return the correct `Amusement IC` card number without needing to connect to SEGA's official AimeDB.
+### Q: The card reader is connected (its lights respond), but it does not read cards.
+**A:**  
+Check whether the card reader is right against the surface of an ADX panel, or whether there is metal under it.  
+If so, raise it with a **non-metallic material** or move it elsewhere, then try again.
 
----
+### Q: The card reader is missing a feature or has a bug.
+**A:**  
+Please send feature suggestions and bug reports to the support group, or message me directly.  
+Confirmed software problems will be fixed as soon as possible.
 
-**Q: Why was my game able to connect to the network before using the card reader, but can't connect after using it?**  
-**A:** After disabling the simulated card reader in Segatools, the game will directly disconnect from the network if it does not detect a card reader. So please check if the card reader's connection and configuration are correct.
+## SEGA Games
 
----
+::: warning
+If you play SDHD 2.55 (CHUNITHM), read the [notice](/en/notice) first.
+:::
 
-**Q: I have confirmed that the card reader is connected (the lights are controlled normally), but I cannot swipe the card.**  
-**A:** Is it attached to the surface of an ADX, or is there metal under the card reader? If so, please raise it with a non-metallic material or move it elsewhere.
+### Q: The number of an official card in the game (starting with 0008) differs from the one printed on its back.
+**A:**  
+With the **official SEGA serial protocol**, the number you get for an `Amusement IC` card depends on whether the server implements AimeDB correctly.
 
----
+- The official servers, and servers that implement AimeDB correctly (such as the Rin server), return the right number  
+- Servers without proper AimeDB access return an incorrect number starting with `0008`
 
-**Q: The card number swiped from the official card in the game (starting with 0008) is different from the one printed on the back.**  
-**A:** If you use the official protocol, the card number you get when swiping an `Amusement IC` card will depend on the server. If the AimeDB server is implemented correctly, it will work (Rin server, official AimeDB). The solution is to change the server, or use the **new AimeIO**.
+Solutions:
+- Use a different server  
+- Or use **HINATA IO** (see [Use on segatools](/en/io/segatools)). **SDHD 2.55 (CHUNITHM Mate Plus)** players should stay on serial mode for now, as HINATA IO on segatools may fail to scan `Amusement IC` cards, see the [notice](/en/notice)
 
-*(Note: **SDHD 2.55 (CHUNITHM Mate Plus)** players should stay on Serial mode for now, as HINATA IO (AimeIO) may fail to scan `Amusement IC` cards — see the SDHD 2.55 FAQ entry at the top of this page.)*
+With HINATA IO on [srs](/en/io/srs), the game also asks the server for the card number, so the result depends on the server as well.
 
----
+### Q: The game could connect to the network before I used the card reader, but not after.
+**A:**  
+In serial mode, with the emulated card reader of srs or segatools turned off, the game disconnects from the network if it does not find a real card reader.  
+Check that the card reader is connected, and that the port, mode, and other settings are correct.
 
-**Q: What if the card reader has too few features / has bugs?**  
-**A:** For feature suggestions or bugs, please directly raise them in the after-sales group or private message me. Software bugs will be fixed as soon as possible after verification.
+### Q: My card is not accepted.
+**A:**  
+Check the message that the game shows:
 
----
+#### 1. `筐体のデータが古いバージョンです` (The data of the cabinet is of an old version)
 
-**Q: What if I can't swipe my card?**  
-**A:** Please pay attention to the game's prompt message:
-1. **筐体のデータが古いバージョンです (The cabinet's data is an old version)**:  
+Check whether you have played a **later version** of the game before.  
+You can also look at the dashboard of your server (the Rin server in this example):
 
-    Please confirm if you have played a higher version of the game before. You can also check the server dashboard interface (e.g., Rin server):
+![rin_ver](assets/rin_ver.png)
 
-    ![rin_ver](assets/rin_ver.png)
+Make sure the game version matches the setting on the server. If necessary, change the version number to the matching version or a lower one.
 
-    Please make sure the game version corresponds, or you can modify the version number to the corresponding game version or lower.
+#### 2. `このモードでは本バージョンのプレイデータが存在しない Aime は使用できません` (An Aime without play data for this version cannot be used in this mode)
 
-2. **このモードでは本バージョンのプレイデータが存在しない Aime は使用できません (Aime cards without play data for this version cannot be used in this mode)**:  
+Check whether **event mode** is on.  
+New accounts cannot be registered in event mode.
 
-    Please confirm if you have enabled tournament mode. New accounts cannot be registered in tournament mode.  
-    Taking SDHD (after CHUNITHM NEW) as an example:
+In SDHD (CHUNITHM NEW and later), for example:
 
-    ![event_mode](assets/event_mode.png)
+![event_mode](assets/event_mode.png)
 
-    Please change **イベントモード (Event Mode)** here to **通常モード (Normal Mode)**.
+Change **イベントモード (Event Mode)** to **通常モード (Normal Mode)**.
 
-3. **通信に失敗しました (Communication failed)**:  
+#### 3. `通信に失敗しました` (Communication failed)
 
-    Please confirm that you are properly connected to the network and have correctly filled in the KeychipID:
+Check the following:
 
-    ![keychip](assets/keychip.png)
+- The game is connected to the network  
+- The KeychipID is correct  
 
-    To obtain and use the KeychipID, please check the server dashboard interface yourself. Here is an example from the Rin server:  
+![keychip](assets/keychip.png)
 
-    ![keychip_rin](assets/keychip_rin.png)
+To get your KeychipID, see the dashboard of your server. On the Rin server, for example:
 
-    For other issues, please check **the card you are using and the connection method**:  
+![keychip_rin](assets/keychip_rin.png)
 
-    Most compatible cards cannot be swiped when using the **official AimeDB**.  
-    [See here if you can't swipe your card with the AimeIO connection method](manual/aimeio/index.md#notes)
+Also check that **the type of your card and the connection method** go together.
 
----
+::: tip
+Most compatible cards cannot be used with the **official AimeDB**.  
+  
+If your card is not accepted with **HINATA IO**, see:  
+[Use HINATA IO on segatools](/en/io/segatools)
+:::
+
+### Q: The card reader does not respond on srs.
+**A:**  
+Look at the log of srs first. If it says that `hinata.dll` was not loaded, its version does not match srs, see [Matching Versions](/en/io/srs#matching-versions).
+
+## Wireless Swipe
+
+### Q: I sent a card, but nothing happens in the game.
+**A:**  
+Check the following:
+
+- The relay and the room ID are exactly the same on the game PC and in HINATA Go  
+- The password is the same on both sides, or not set on either  
+- Both sides can reach the relay. The public relay `aime-ws.neri.moe` requires a network that can reach Cloudflare  
+- The game is on a screen that waits for a card
+
+For the setup, see [Wireless Swipe](/en/io/remote).

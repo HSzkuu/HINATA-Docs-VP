@@ -7,29 +7,26 @@ hero:
   tagline: "General-purpose multifunctional arcade game card reader"
   actions:
     - theme: brand
-      text: Quick Start
-      link: ./guide
+      text: Connect to a Game
+      link: /en/game-setting/
     - theme: alt
       text: Download Center
-      link: ./downloads
-    - theme: alt
-      text: HINATA Go
-      link: ./go/
+      link: /en/downloads
 
 features:
-  - title: Three-vendor Game Support & Fully Automatic Switching
+  - title: HINATA Card Reader
     details: |
-      Supports mainstream arcade games from SEGA, KONAMI, and BANDAI NAMCO<br>Automatically switches by game type and protocol without manual configuration
-    link: ./game-setting/
-    linkText: Set up your games
-  - title: Device Management & Firmware Update
+      A USB card reader for a game PC or a phone. Use it to tap physical cards in arcade games from SEGA, KONAMI, and Bandai Namco.
+    link: /en/usage
+    linkText: Usage
+  - title: HINATA Go
     details: |
-      Manage devices and CardIO settings visually via HINATA Go and HINATA Client<br>Supports card management, card writing, PN532 passthrough mode, and more<br>Firmware is updated from time to time for new features and compatibility improvements
-    link: ./configuration
-    linkText: Manage your reader
-  - title: Support Service
+      An app for Android, iOS, and the web that saves cards, reads card information, and sends card numbers to games. It works without a card reader, and can manage one when it is connected.
+    link: /en/go/
+    linkText: Get started
+  - title: HINATA IO
     details: |
-      Replacement-only service within one year for non-human damage<br>QQ group and private-message support are available for centralized issue handling
-    link: ./purchase_contact
-    linkText: Purchase & Support
+      A DLL for the game PC that passes cards from the card reader or HINATA Go to the game. It works without a card reader: with HINATA Go, you can swipe wirelessly.
+    link: /en/io/
+    linkText: Overview
 ---

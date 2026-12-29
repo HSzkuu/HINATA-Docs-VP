@@ -19,4 +19,15 @@
 
 ![add-card](assets/add-card.jpg)
 
-Access Code 必须为 **非 3 开头的 20 位数字**
+Access Code 的写法见[卡号规则](#卡号规则)。
+
+## 卡号规则
+
+Access Code 为 **20 位数字**：
+
+| 开头 | 处理方式 |
+| :--- | :--- |
+| `3` | Banapassport 卡号，须为合法的 Banapassport 卡号 |
+| 其他 | Aime 卡号 |
+
+部分游戏对卡号另有限制，见[公告](/notice)。

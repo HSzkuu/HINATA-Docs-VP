@@ -2,45 +2,13 @@
 
 ## Advanced Settings in AimeIO Mode
 
+"AimeIO mode" in HINATA Client uses [HINATA IO](/en/io/). The options here correspond to its settings, which are explained in [Use on segatools](/en/io/segatools).
+
 ![aimeio-advanced](<assets/aimeio-advanced.png>)
 
 ### Remote Swiping Server Address (serverUrl)
 
-Used to enable the **Remote Swiping Feature**.
-
-#### What is the Remote Swiping Feature?
-
-When you don't have a card reader or a physical Aime / BANA PASSPORT / Amusement IC card, setting this up allows you to swipe a card using only the card number. This is suitable for situations where there is no card reader or someone forgot their card and needs to log in to their account.
-
-#### How to Use
-
-1. Enter the following in **Remote Swiping Server Address (serverUrl)**:
-
-```
-wss://aime-ws.neri.moe/REPLACEME
-```
-
-2. Change `REPLACEME` to your preferred string, for example:
-
-```
-wss://aime-ws.neri.moe/cerisebouquet
-```
-
-3. Click **Apply Changes**.
-
-After configuring, you can visit:
-
-[https://aime-portal.neri.moe](https://aime-portal.neri.moe)
-
-![aime-portal](</assets/aime-portal.png>)
-
-Change the ReplaceME in the URL to the same string as your configuration, for example:
-
-```
-https://aime-ws.neri.moe/cerisebouquet
-```
-
-Then enter the **20-digit Access Code** and click **Send** to swipe remotely.
+Enables [wireless swipe](/en/io/remote). For the address to enter, see [Set Up the Game PC](/en/io/remote#step-1-set-up-the-game-pc). Then click **Apply Changes**.
 
 ### Third-party AimeIO DLL Multiplexing (dllMux)
 
@@ -58,7 +26,7 @@ For example, you can mount:
 * `mageki.dll`
 * `yubideck.dll`
 
-Once added, HINATA will **load these AimeIO devices simultaneously** at runtime.
+Once added, HINATA IO will **load these AimeIO devices simultaneously** at runtime.
 
 
 ## Advanced Settings in COM Serial Mode

@@ -1,6 +1,6 @@
 # HINATA 使用文档 VitePress Version
 
-<https://hinata.shizk.moe/>
+<https://hinata.neri.moe/>
 
 Thanks to:
 

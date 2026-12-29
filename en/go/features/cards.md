@@ -19,4 +19,15 @@ Click the **Add Card** button at the bottom right to enter the manual card addit
 
 ![add-card](assets/add-card.jpg)
 
-Access Code must be **a 20-digit number not starting with 3**
+For how to write an Access Code, see [Card Number Rules](#card-number-rules).
+
+## Card Number Rules
+
+An Access Code is a **20-digit number**:
+
+| Starts with | Treated as |
+| :--- | :--- |
+| `3` | A Banapassport number, which must be a valid one |
+| Anything else | An Aime number |
+
+Some games have further restrictions, see the [notice](/en/notice).
