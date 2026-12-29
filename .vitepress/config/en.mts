@@ -19,15 +19,15 @@ export const en = defineConfig({
       { text: 'Downloads', link: '/en/downloads' },
       { text: 'Notices', link: '/en/notice' },
       { text: 'What\'s New<span class="whats-new-dot" aria-hidden="true"></span>', link: '/en/whats-new' },
-      { text: 'Purchase & Support', link: '/en/purchase_contact' },
       {
-        text: 'Videos',
+        text: 'More',
         items: [
+          { text: 'Purchase & Support', link: '/en/purchase_contact' },
           { text: 'Introduction Video', link: 'https://www.bilibili.com/video/BV1Gi421i7ej/' },
-          { text: 'Video Manual', link: 'https://www.bilibili.com/video/BV1VQCUYyEGA/' }
+          { text: 'Video Manual', link: 'https://www.bilibili.com/video/BV1VQCUYyEGA/' },
+          { text: 'QQ Group', link: 'https://qm.qq.com/q/uKIsTeNXyw' }
         ]
-      },
-      { text: 'QQ Group', link: 'https://qm.qq.com/q/uKIsTeNXyw' }
+      }
     ],
 
     sidebar: [
