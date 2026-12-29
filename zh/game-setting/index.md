@@ -12,7 +12,7 @@
 | :--- | :--- | :--- | :--- |
 | SEGA | [srs + HINATA IO](/io/srs) | ✓ | ✓ |
 | SEGA | [segatools + HINATA IO](/io/segatools) | ✓ | ✓ |
-| SEGA | [segatools 串口模式](/game-setting/sega/manual/serial/) | ✓ | ✗ |
+| SEGA | [串口模式](/game-setting/sega/manual/serial/) | ✓ | ✗ |
 | KONAMI | [读卡器的 CardIO](/game-setting/konami/) | ✓ | ✗ |
 | KONAMI | [HINATA Go 发送到 SpiceAPI](/go/features/game-connection#spiceapi) | ✗ | ✓ |
 | 太鼓之达人 | [TAL + HINATA IO](/game-setting/bandai-namco/#hinata-io-太鼓之达人) | ✓ | ✓ |
@@ -23,12 +23,14 @@
 
 ## SEGA 游戏
 
-先看游戏用什么启动：
+有两种方式：
 
-- **srs**：使用 [srs + HINATA IO](/io/srs)。
-- **segatools**：使用 HINATA IO 或串口模式。[HINATA Client](/game-setting/sega/hinata-client/) 是这两种方式的图形界面，可以代替手动修改文件。
+- **HINATA IO**：由装在游戏电脑上的 `hinata.dll` 把卡片交给游戏。按游戏用什么启动，选择[在 srs 上使用](/io/srs)或[在 segatools 上使用](/io/segatools)。
+- **串口模式**：游戏通过 SEGA 官方串口协议直接与读卡器通信，不经过 srs、segatools 或 HINATA IO。只需要在 srs 或 segatools 中关闭模拟的读卡器，见[串口模式](/game-setting/sega/manual/serial/)。
 
-### segatools 上两种方式的区别
+使用 segatools 时，可以用 [HINATA Client](/game-setting/sega/hinata-client/) 的图形界面完成这两种方式的配置，代替手动修改文件。
+
+### 两种方式的区别
 
 | | HINATA IO | 串口模式 |
 | :--- | :--- | :--- |
@@ -36,9 +38,9 @@
 | Windows 串口设置 | 不需要 | 需要让读卡器与游戏的 COM 口一致 |
 | 游戏中插拔读卡器 | 支持 | 不支持 |
 | 与刷卡键共存 | 可以 | 不可以 |
-| `Amusement IC` 的卡号 | 直接从卡片读取 | 由服务器返回。未接入 AimeDB 的服务器会返回 `0008` 开头的错误卡号 |
+| `Amusement IC` 的卡号 | segatools 上直接从卡片读取，srs 上由服务器返回 | 由服务器返回。未接入 AimeDB 的服务器会返回 `0008` 开头的错误卡号 |
 | 读卡器没有连上时 | 游戏照常运行 | 游戏断开网络 |
-| 用 `Amusement IC` 登录 SEGA 官服 | 不可以 | 可以 |
+| 用 `Amusement IC` 登录 SEGA 官服 | segatools 上不可以 | 可以 |
 
 没有特殊需求时使用 HINATA IO。SDHD 2.55 的情况不同，见[公告](/notice)。
 

@@ -51,7 +51,7 @@ export const zh = defineConfig({
             items: [
               { text: 'srs + HINATA IO', link: '/io/srs' },
               { text: 'segatools + HINATA IO', link: '/io/segatools' },
-              { text: 'segatools 串口模式', link: '/game-setting/sega/manual/serial/' },
+              { text: '串口模式', link: '/game-setting/sega/manual/serial/' },
               { text: '修改游戏的端口号', link: '/game-setting/sega/manual/serial/com_port' },
               { text: 'HINATA Client', link: '/game-setting/sega/hinata-client/' },
               { text: 'HINATA Client 高级设置', link: '/game-setting/sega/hinata-client/advanced' },
