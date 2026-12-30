@@ -22,7 +22,7 @@ The relay address and the password are empty by default.
 | Host | File | Relay address | Password |
 | :--- | :--- | :--- | :--- |
 | segatools | `[aimeio]` in `segatools.ini` | `serverUrl` | `remotePassword` |
-| srs | `[hinata]` in `srs.toml` | `server_url` | `remote_password` |
+| sins | `[hinata]` in `sins.toml` | `server_url` | `remote_password` |
 | TAL (Taiko no Tatsujin) | `[hinata]` in `hinata.ini` | `serverUrl` | `remotePassword` |
 
 Write the relay address as `wss://<relay>/<room ID>`. An http(s) address works too.
@@ -35,7 +35,7 @@ serverUrl=wss://aime-ws.neri.moe/<room ID>
 remotePassword=<password>
 ```
 
-Example for srs:
+Example for sins:
 
 ```toml
 [hinata]
@@ -43,7 +43,7 @@ server_url = "wss://aime-ws.neri.moe/<room ID>"
 remote_password = "<password>"
 ```
 
-To install HINATA IO, see [Use on srs](/en/io/srs), [Use on segatools](/en/io/segatools), or [Taiko no Tatsujin](/en/game-setting/bandai-namco/#hinata-io-taiko-no-tatsujin). In HINATA Client, enter the address in the [advanced settings](/en/game-setting/sega/hinata-client/advanced).
+To install HINATA IO, see [Use on sins](/en/io/sins), [Use on segatools](/en/io/segatools), or [Taiko no Tatsujin](/en/game-setting/bandai-namco/#hinata-io-taiko-no-tatsujin). In HINATA Client, enter the address in the [advanced settings](/en/game-setting/sega/hinata-client/advanced).
 
 ## Step 2: Set Up HINATA Go
 

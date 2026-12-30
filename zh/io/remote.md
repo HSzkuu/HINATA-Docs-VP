@@ -22,7 +22,7 @@ Go 与 IO 之间没有局域网直连，两边都必须能访问中继。
 | 宿主 | 文件 | 中继地址 | 密码 |
 | :--- | :--- | :--- | :--- |
 | segatools | `segatools.ini` 的 `[aimeio]` | `serverUrl` | `remotePassword` |
-| srs | `srs.toml` 的 `[hinata]` | `server_url` | `remote_password` |
+| sins | `sins.toml` 的 `[hinata]` | `server_url` | `remote_password` |
 | TAL（太鼓之达人） | `hinata.ini` 的 `[hinata]` | `serverUrl` | `remotePassword` |
 
 中继地址写成 `wss://<中继>/<房间 id>`，也可以写成 http(s) 地址。
@@ -35,7 +35,7 @@ serverUrl=wss://aime-ws.neri.moe/<房间 id>
 remotePassword=<密码>
 ```
 
-srs 的例子：
+sins 的例子：
 
 ```toml
 [hinata]
@@ -43,7 +43,7 @@ server_url = "wss://aime-ws.neri.moe/<房间 id>"
 remote_password = "<密码>"
 ```
 
-HINATA IO 的安装见[在 srs 上使用](/io/srs)、[在 segatools 上使用](/io/segatools)和[太鼓之达人](/game-setting/bandai-namco/#hinata-io-太鼓之达人)。使用 HINATA Client 时，在[高级设置](/game-setting/sega/hinata-client/advanced)中填写。
+HINATA IO 的安装见[在 sins 上使用](/io/sins)、[在 segatools 上使用](/io/segatools)和[太鼓之达人](/game-setting/bandai-namco/#hinata-io-太鼓之达人)。使用 HINATA Client 时，在[高级设置](/game-setting/sega/hinata-client/advanced)中填写。
 
 ## 第二步：设置 HINATA Go
 

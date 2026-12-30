@@ -43,7 +43,7 @@ HINATA Go 是一款多平台 NFC 卡片工具，支持卡片信息查看、卡�
 
 ## HINATA IO
 
-HINATA IO 是装在游戏电脑上的 `hinata.dll`。同一个文件既是 srs 的插件，也是 segatools 的 `aimeio` DLL，还可以由 TAL 加载用于《太鼓之达人》。各自的用法见 [HINATA IO 简介](/io/)，《太鼓之达人》的放置位置与配置见 [Bandai Namco 游戏配置说明](/game-setting/bandai-namco/)。
+HINATA IO 是装在游戏电脑上的 `hinata.dll`。同一个文件既是 sins 的插件，也是 segatools 的 `aimeio` DLL，还可以由 TAL 加载用于《太鼓之达人》。各自的用法见 [HINATA IO 简介](/io/)，《太鼓之达人》的放置位置与配置见 [Bandai Namco 游戏配置说明](/game-setting/bandai-namco/)。
 
 <Links
   :grid="2"

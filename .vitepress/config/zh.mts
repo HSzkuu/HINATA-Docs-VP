@@ -49,7 +49,7 @@ export const zh = defineConfig({
             text: 'SEGA',
             collapsed: false,
             items: [
-              { text: 'srs + HINATA IO', link: '/io/srs' },
+              { text: 'sins + HINATA IO', link: '/io/sins' },
               { text: 'segatools + HINATA IO', link: '/io/segatools' },
               { text: '串口模式', link: '/game-setting/sega/manual/serial/' },
               { text: '修改游戏的端口号', link: '/game-setting/sega/manual/serial/com_port' },

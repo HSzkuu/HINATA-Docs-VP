@@ -10,7 +10,7 @@ If you play SDHD 2.55 (CHUNITHM), read the [notice](/en/notice) first.
 
 | Game | Method | Card reader | Phone only |
 | :--- | :--- | :--- | :--- |
-| SEGA | [srs + HINATA IO](/en/io/srs) | ✓ | ✓ |
+| SEGA | [sins + HINATA IO](/en/io/sins) | ✓ | ✓ |
 | SEGA | [segatools + HINATA IO](/en/io/segatools) | ✓ | ✓ |
 | SEGA | [Serial mode](/en/game-setting/sega/manual/serial/) | ✓ | ✗ |
 | KONAMI | [CardIO of the card reader](/en/game-setting/konami/) | ✓ | ✗ |
@@ -25,8 +25,8 @@ If you play SDHD 2.55 (CHUNITHM), read the [notice](/en/notice) first.
 
 There are two methods:
 
-- **HINATA IO**: `hinata.dll` on the game PC passes cards to the game. Depending on what starts your game, see [Use on srs](/en/io/srs) or [Use on segatools](/en/io/segatools).
-- **Serial mode**: the game talks directly to the card reader over the official SEGA serial protocol, without srs, segatools, or HINATA IO in between. You only have to turn off the emulated card reader in srs or segatools, see [Serial Mode](/en/game-setting/sega/manual/serial/).
+- **HINATA IO**: `hinata.dll` on the game PC passes cards to the game. Depending on what starts your game, see [Use on sins](/en/io/sins) or [Use on segatools](/en/io/segatools).
+- **Serial mode**: the game talks directly to the card reader over the official SEGA serial protocol, without sins, segatools, or HINATA IO in between. You only have to turn off the emulated card reader in sins or segatools, see [Serial Mode](/en/game-setting/sega/manual/serial/).
 
 On segatools, [HINATA Client](/en/game-setting/sega/hinata-client/) can configure both methods in a graphical interface, so you do not have to edit files.
 
@@ -38,9 +38,9 @@ On segatools, [HINATA Client](/en/game-setting/sega/hinata-client/) can configur
 | Windows serial port setup | Not needed | The COM port of the reader must match that of the game |
 | Plugging and unplugging the reader in-game | Supported | Not supported |
 | Works together with the scan key | Yes | No |
-| Card number of `Amusement IC` | Read directly from the card on segatools, returned by the server on srs | Returned by the server. Servers without AimeDB access return an incorrect number starting with `0008` |
+| Card number of `Amusement IC` | Read directly from the card on segatools, returned by the server on sins | Returned by the server. Servers without AimeDB access return an incorrect number starting with `0008` |
 | If the reader is not connected | The game runs normally | The game disconnects from the network |
-| Logging in to official SEGA servers with `Amusement IC` | Yes on srs, no on segatools | Yes |
+| Logging in to official SEGA servers with `Amusement IC` | Yes on sins, no on segatools | Yes |
 
 Use HINATA IO unless you have special requirements. SDHD 2.55 is different, see the [notice](/en/notice).
 

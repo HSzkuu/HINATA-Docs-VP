@@ -29,11 +29,11 @@
 - 更换服务器  
 - 或改用 **HINATA IO**（见[在 segatools 上使用](/io/segatools)。注意：**SDHD 2.55（CHUNITHM Mate Plus）** 玩家请暂先保留在串口模式，因为 HINATA IO 在 segatools 上可能会无法扫描 `Amusement IC`，详见[公告](/notice)）
 
-在 [srs](/io/srs) 上使用 HINATA IO 时，卡号同样由游戏向服务器查询，结果也取决于服务器。
+在 [sins](/io/sins) 上使用 HINATA IO 时，卡号同样由游戏向服务器查询，结果也取决于服务器。
 
 ### Q: 为什么我在使用读卡器之前游戏能联网，但使用后就无法联网？
 **A:**  
-使用串口模式时，在关闭 srs 或 segatools 模拟的读卡器后，如果游戏未能检测到真实读卡器，游戏会直接判定为异常并断网。  
+使用串口模式时，在关闭 sins 或 segatools 模拟的读卡器后，如果游戏未能检测到真实读卡器，游戏会直接判定为异常并断网。  
 请检查读卡器是否正确连接，以及端口、模式等配置是否正确。
 
 ### Q: 刷不上卡怎么办？
@@ -82,9 +82,9 @@ KeychipID 的获取方式请查看所使用服务器的仪表板页面，以下�
 [在 segatools 上使用 HINATA IO](/io/segatools)
 :::
 
-### Q: 在 srs 上读卡器没有反应？
+### Q: 在 sins 上读卡器没有反应？
 **A:**  
-先查看 srs 的日志。如果日志说明 `hinata.dll` 没有被加载，是它与 srs 的版本对不上，见[版本对应](/io/srs#版本对应)。
+先查看 sins 的日志。如果日志说明 `hinata.dll` 没有被加载，是它与 sins 的版本对不上，见[版本对应](/io/sins#版本对应)。
 
 ## 无线刷卡
 

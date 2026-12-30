@@ -10,11 +10,11 @@ HINATA IO 只有一个 DLL。它根据调用自己的程序判断宿主，不同
 
 | 宿主 | 加载方式 | 位数 | 页面 |
 | :--- | :--- | :--- | :--- |
-| srs | 原生插件 | 仅 64 位 | [在 srs 上使用](/io/srs) |
+| sins | 原生插件 | 仅 64 位 | [在 sins 上使用](/io/sins) |
 | segatools | `aimeio` DLL | 64 位或 32 位 | [在 segatools 上使用](/io/segatools) |
 | TAL（太鼓之达人） | 读卡器 DLL | 64 位 | [Bandai Namco](/game-setting/bandai-namco/) |
 
-[srs](https://github.com/nerimoe/srs) 是 segatools 的替代品，两者选其一。
+[sins](https://github.com/nerimoe/sins) 是 segatools 的替代品，两者选其一。
 
 ## 下载
 
@@ -41,26 +41,26 @@ HINATA IO 只有一个 DLL。它根据调用自己的程序判断宿主，不同
 | 自动更新 | |
 | 机台监控 | |
 
-在 srs 上，没有读卡器时，经网络送来的卡片会放到 srs 自带的模拟读卡器上。
+在 sins 上，没有读卡器时，经网络送来的卡片会放到 sins 自带的模拟读卡器上。
 
 HINATA IO 不检查读卡器固件的最低版本。
 
 ## 功能 × 宿主
 
-| 功能 | srs | segatools | TAL |
+| 功能 | sins | segatools | TAL |
 | :--- | :--- | :--- | :--- |
 | USB 读卡 | ✓ | ✓ | ✓ |
 | 无线刷卡 | ✓ | ✓ | ✓ |
-| 卡号文件与刷卡键 | 由 srs 提供 | ✓ | ✗ |
-| 串接其他 IO DLL | 由 srs 提供 | ✓（`dllMux`） | ✗ |
-| 更新 `hinata.dll` | 由 srs 提供 | ✓（`autoUpdate`） | ✓（`autoUpdate`） |
+| 卡号文件与刷卡键 | 由 sins 提供 | ✓ | ✗ |
+| 串接其他 IO DLL | 由 sins 提供 | ✓（`dllMux`） | ✗ |
+| 更新 `hinata.dll` | 由 sins 提供 | ✓（`autoUpdate`） | ✓（`autoUpdate`） |
 | 游戏灯光同步到读卡器 | ✓ | ✓ | ✗ |
 | 交通联合卡 | ✓ | ✓ | ✓ |
 | 上报卡片 | ✓ | ✓ | ✓ |
 | 机台监控 | ✓ | ✓ | ✗ |
 | 热插拔与多台读卡器 | ✓ | ✓ | ✓ |
-| 设置所在位置 | `srs.toml` 的 `[hinata]` | `hinata.ini` 或 `segatools.ini` | `hinata.ini` |
+| 设置所在位置 | `sins.toml` 的 `[hinata]` | `hinata.ini` 或 `segatools.ini` | `hinata.ini` |
 
-「✓」表示可用，「✗」表示不可用，「由 srs 提供」表示这是 srs 自身的功能。
+「✓」表示可用，「✗」表示不可用，「由 sins 提供」表示这是 sins 自身的功能。
 
 机台监控读取的是 amdaemon 的 `sysfile.dat`。没有这个文件的游戏（如太鼓之达人）不会启动监控。
