@@ -30,6 +30,16 @@
 
 使用 segatools 时，可以用 [HINATA Client](/game-setting/sega/hinata-client/) 的图形界面完成这两种方式的配置，代替手动修改文件。
 
+### 选 sins 还是 segatools
+
+两者都能让 SEGA 游戏在普通电脑上运行，HINATA IO 都支持，选其一即可。游戏在 [sins 的支持列表](https://sins.neri.moe/games)中时，推荐 sins：
+
+- **原汁原味**：游戏文件不改动，游戏的读卡器指令由读卡器上的真实卡片应答，`Amusement IC` 可以登录 SEGA 官服。
+- **高扩展性**：读卡器、手柄、灯光和新游戏都可以是插件，多个插件可以同时工作，segatools 的 IO DLL 也能直接使用。
+- **配置简单**：一个 `sins.exe` 适用于所有游戏，自动写好配置并导入 `segatools.ini`，之后在浏览器中修改。
+
+游戏不在列表中，或者需要 maimai DX 触摸面板的模拟时，使用 segatools。sins 尚未发布 1.0，完整的对比见[为什么用 sins](https://sins.neri.moe/guide/why)。
+
 ### 两种方式的区别
 
 | | HINATA IO | 串口模式 |

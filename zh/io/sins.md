@@ -1,6 +1,6 @@
 # 在 sins 上使用
 
-本页说明如何把 HINATA IO 装进 [sins](https://github.com/nerimoe/sins)，以及它在 sins 上有哪些设置。sins 取代 segatools，HINATA IO 在其中是一个原生插件。
+本页说明如何把 HINATA IO 装进 [sins](https://github.com/nerimoe/sins)，以及它在 sins 上有哪些设置。sins 取代 segatools，HINATA IO 在其中是一个原生插件。两者的区别见[选 sins 还是 segatools](/game-setting/#选-sins-还是-segatools)。
 
 ## 要求
 

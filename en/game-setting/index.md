@@ -30,6 +30,16 @@ There are two methods:
 
 On segatools, [HINATA Client](/en/game-setting/sega/hinata-client/) can configure both methods in a graphical interface, so you do not have to edit files.
 
+### sins or segatools
+
+Both run SEGA games on a normal PC, and HINATA IO supports both. You only need one of them. If your game is on the [list of games sins supports](https://sins.neri.moe/games) (Chinese), we recommend sins:
+
+- **True to the original**: the game files stay untouched, and the card on your reader answers the reader commands of the game itself, so `Amusement IC` can log in to official SEGA servers.
+- **Highly extensible**: card readers, controllers, lights, and new games can all be plugins, and several plugins work at the same time. The IO DLLs of segatools work, too.
+- **Easy to set up**: one `sins.exe` for all games. It writes the configuration, imports `segatools.ini`, and lets you change the settings in your browser.
+
+Use segatools if your game is not on the list, or if you need the touch panel of maimai DX emulated. sins has not reached 1.0 yet. For the full comparison, see [Why sins](https://sins.neri.moe/guide/why) (Chinese).
+
 ### How the Two Methods Differ
 
 | | HINATA IO | Serial mode |
