@@ -29,6 +29,8 @@ The plugin interface of sins is still changing, so `hinata.dll` must match sins.
 | Later than 1.2.11 | sins 0.6.0 and later |
 | 1.2.10, 1.2.11 | srs 0.5.0 |
 
+If you are still on srs 0.5.0, put `hinata.dll` into the `srs_plugins` folder next to `srs.exe`, and write the settings in `srs.toml`. The rest of this page applies as it is.
+
 When you move from srs to sins, replace `hinata.dll` manually once. After that, sins keeps it up to date.
 
 ## With and Without a Card Reader

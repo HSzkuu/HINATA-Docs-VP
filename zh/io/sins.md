@@ -29,6 +29,8 @@ sins 的插件接口仍在变动，`hinata.dll` 必须与 sins 对应。对不�
 | 1.2.11 之后的版本 | sins 0.6.0 起 |
 | 1.2.10、1.2.11 | srs 0.5.0 |
 
+仍在使用 srs 0.5.0 时，`hinata.dll` 放在 `srs.exe` 旁边的 `srs_plugins` 文件夹，设置写在 `srs.toml`，其余与本页相同。
+
 从 srs 换到 sins 时，需要手动换一次 `hinata.dll`，之后由 sins 自动更新。
 
 ## 有读卡器和没有读卡器
