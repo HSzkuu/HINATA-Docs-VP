@@ -2,8 +2,6 @@
 
 This page explains how to install HINATA IO in [sins](https://github.com/nerimoe/sins) and which settings it has there. sins takes the place of segatools, and HINATA IO is a native plugin of it.
 
-sins used to be called srs. Versions up to 0.5.0 have the old name.
-
 ## Requirements
 
 | Item | Requirement |
@@ -24,14 +22,7 @@ From then on, sins keeps `hinata.dll` up to date. You do not need to replace it 
 
 The plugin interface of sins is still changing, so `hinata.dll` must match sins. If it does not, sins does not load it and writes the reason to its log. The game still starts, but the card reader does not work.
 
-| HINATA IO | Goes with |
-| :--- | :--- |
-| Later than 1.2.11 | sins 0.6.0 and later |
-| 1.2.10, 1.2.11 | srs 0.5.0 |
-
-If you are still on srs 0.5.0, put `hinata.dll` into the `srs_plugins` folder next to `srs.exe`, and write the settings in `srs.toml`. The rest of this page applies as it is.
-
-When you move from srs to sins, replace `hinata.dll` manually once. After that, sins keeps it up to date.
+Use the latest version of both.
 
 ## With and Without a Card Reader
 

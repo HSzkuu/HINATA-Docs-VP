@@ -2,8 +2,6 @@
 
 本页说明如何把 HINATA IO 装进 [sins](https://github.com/nerimoe/sins)，以及它在 sins 上有哪些设置。sins 取代 segatools，HINATA IO 在其中是一个原生插件。
 
-sins 以前叫 srs，0.5.0 及更早的版本用的是旧名。
-
 ## 要求
 
 | 项目 | 要求 |
@@ -24,14 +22,7 @@ sins 以前叫 srs，0.5.0 及更早的版本用的是旧名。
 
 sins 的插件接口仍在变动，`hinata.dll` 必须与 sins 对应。对不上时 sins 不加载它，并在日志中写明原因，游戏照常启动，但读卡器不可用。
 
-| HINATA IO | 对应的版本 |
-| :--- | :--- |
-| 1.2.11 之后的版本 | sins 0.6.0 起 |
-| 1.2.10、1.2.11 | srs 0.5.0 |
-
-仍在使用 srs 0.5.0 时，`hinata.dll` 放在 `srs.exe` 旁边的 `srs_plugins` 文件夹，设置写在 `srs.toml`，其余与本页相同。
-
-从 srs 换到 sins 时，需要手动换一次 `hinata.dll`，之后由 sins 自动更新。
+两者都使用最新版即可。
 
 ## 有读卡器和没有读卡器
 
