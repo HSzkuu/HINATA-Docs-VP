@@ -32,13 +32,15 @@
 
 ### 选 sins 还是 segatools
 
-两者都能让 SEGA 游戏在普通电脑上运行，HINATA IO 都支持，选其一即可。游戏在 [sins 的支持列表](https://sins.neri.moe/games)中时，推荐 sins：
+两者的目标相同：让 SEGA 游戏在普通电脑上原样运行。HINATA IO 都支持，选其一即可。游戏在 [sins 的支持列表](https://sins.neri.moe/games)中时，推荐 sins：
 
-- **原汁原味**：游戏文件不改动，游戏的读卡器指令由读卡器上的真实卡片应答，`Amusement IC` 可以登录 SEGA 官服。
-- **高扩展性**：读卡器、手柄、灯光和新游戏都可以是插件，多个插件可以同时工作，segatools 的 IO DLL 也能直接使用。
+- **多种输入可以共存**：segatools 的每种输入接口只能指定一个 DLL，换上手台的 DLL 后，自带的键盘输入就不再可用。sins 上键盘、手台、手柄和多个读卡器可以同时使用，segatools 的 IO DLL 也能直接放进去。
+- **扩展不需要修改版**：segatools 接口之外的功能只能改它的源码，因此出现了许多互不兼容的修改版。sins 的每一部分都可以由插件增加或替换，所有人用同一个 `sins.exe`。
 - **配置简单**：一个 `sins.exe` 适用于所有游戏，自动写好配置并导入 `segatools.ini`，之后在浏览器中修改。
 
-游戏不在列表中，或者需要 maimai DX 触摸面板的模拟时，使用 segatools。sins 尚未发布 1.0，完整的对比见[为什么用 sins](https://sins.neri.moe/guide/why)。
+游戏不在列表中时，使用 segatools。sins 尚未发布 1.0，完整的对比见[为什么用 sins](https://sins.neri.moe/guide/why)。
+
+在 sins 上用触摸屏游玩 maimai DX 时，需要另外安装 AquaMai 或 MuMod，见 [maimai DX 的触摸](https://sins.neri.moe/games#maimai-dx-的触摸)。
 
 ### 两种方式的区别
 

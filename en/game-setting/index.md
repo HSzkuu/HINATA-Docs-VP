@@ -32,13 +32,15 @@ On segatools, [HINATA Client](/en/game-setting/sega/hinata-client/) can configur
 
 ### sins or segatools
 
-Both run SEGA games on a normal PC, and HINATA IO supports both. You only need one of them. If your game is on the [list of games sins supports](https://sins.neri.moe/games) (Chinese), we recommend sins:
+Both have the same goal: running SEGA games on a normal PC just as they are. HINATA IO supports both, and you only need one of them. If your game is on the [list of games sins supports](https://sins.neri.moe/games) (Chinese), we recommend sins:
 
-- **True to the original**: the game files stay untouched, and the card on your reader answers the reader commands of the game itself, so `Amusement IC` can log in to official SEGA servers.
-- **Highly extensible**: card readers, controllers, lights, and new games can all be plugins, and several plugins work at the same time. The IO DLLs of segatools work, too.
+- **Several inputs at the same time**: segatools takes one DLL for each input interface, so its own keyboard input no longer works once you set the DLL of a controller. On sins, the keyboard, arcade controllers, gamepads, and several card readers work together, and you can use the IO DLLs of segatools as they are.
+- **No modified builds**: anything beyond the interfaces of segatools means changing its source code, which has led to many modified versions that cannot be combined. On sins, plugins can add or replace every part, and everyone uses the same `sins.exe`.
 - **Easy to set up**: one `sins.exe` for all games. It writes the configuration, imports `segatools.ini`, and lets you change the settings in your browser.
 
-Use segatools if your game is not on the list, or if you need the touch panel of maimai DX emulated. sins has not reached 1.0 yet. For the full comparison, see [Why sins](https://sins.neri.moe/guide/why) (Chinese).
+Use segatools if your game is not on the list. sins has not reached 1.0 yet. For the full comparison, see [Why sins](https://sins.neri.moe/guide/why) (Chinese).
+
+To play maimai DX on sins with a touchscreen, also install [AquaMai](https://github.com/MuNET-OSS/AquaMai) or its auto-updater [MuMod](https://github.com/MuNET-OSS/AquaMai/tree/HEAD/MuMod).
 
 ### How the Two Methods Differ
 
