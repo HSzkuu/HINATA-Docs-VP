@@ -1,9 +1,9 @@
 # 使用 SEGA 官方串口协议连接游戏
 
-串口模式下，游戏通过 SEGA 官方串口协议直接与 HINATA 读卡器通信，和使用官方读卡器时一样。它是读卡器自身的功能，不依赖 srs、segatools 或 HINATA IO。
+串口模式下，游戏通过 SEGA 官方串口协议直接与 HINATA 读卡器通信，和使用官方读卡器时一样。它是读卡器自身的功能，不依赖 sins、segatools 或 HINATA IO。
 
 ::: tip 食用须知
-srs 和 segatools 默认会模拟一台读卡器，使用串口模式时需要把它关闭，让游戏直接访问真实的读卡器。
+sins 和 segatools 默认会模拟一台读卡器，使用串口模式时需要把它关闭，让游戏直接访问真实的读卡器。
 
 如果在关闭后，游戏未能成功连接读卡器（例如端口号配置错误），游戏将会直接断网。
 请在确认配置无误后重新启动游戏。
@@ -76,7 +76,7 @@ srs 和 segatools 默认会模拟一台读卡器，使用串口模式时需要�
 
 1. 关闭模拟的读卡器。
 
-   使用 srs 时，打开 `srs.toml`，把 `[devices]` 中的 `nfc` 设为 `false`：
+   使用 sins 时，打开 `sins.toml`，把 `[devices]` 中的 `nfc` 设为 `false`：
 
    ```toml
    [devices]

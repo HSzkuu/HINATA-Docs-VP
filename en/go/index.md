@@ -14,7 +14,7 @@
 
 HINATA Go is a multi-platform NFC card tool and wireless arcade card reader (works standalone with your phone, no physical reader required) that supports card information viewing and card reader emulation:
 * **Card Information Viewer**: Scan cards via built-in NFC or a connected HINATA Card Reader to check balances and transaction histories for transit cards (Japanese transit cards, China T-Union), or retrieve real Access Codes and card data for arcade/amusement cards. (Note: due to Apple CoreNFC restrictions, iOS cannot read MIFARE Classic / M1 cards such as legacy Aime or legacy Banapassport.)
-* **Card Reader Mode**: Configure and select a game instance to automatically send swiped card data to target games, supporting `srs`, `segatools`, and `TAL` (all through [HINATA IO](/en/io/)), and `spicetools` (SpiceAPI).
+* **Card Reader Mode**: Configure and select a game instance to automatically send swiped card data to target games, supporting `sins`, `segatools`, and `TAL` (all through [HINATA IO](/en/io/)), and `spicetools` (SpiceAPI).
 * **Card Management**: Organize your cards using folders, keep track of swipe history, and import or export card data.
 * **Card Writing**: Write Aime / Banapass Access Codes to MIFARE Classic 1K cards with rewritable or permanently read-only modes.
 * **Card Emulation**: With a HINATA reader connected, let the reader act as a saved NDEF dataset, FeliCa card, Amusement IC, or MIFARE Classic 1K card for a phone or another reader.

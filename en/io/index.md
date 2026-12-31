@@ -10,11 +10,11 @@ HINATA IO is a single DLL. It tells its host by the program that calls it, so yo
 
 | Host | Loaded as | Architecture | Page |
 | :--- | :--- | :--- | :--- |
-| srs | Native plugin | 64-bit only | [Use on srs](/en/io/srs) |
+| sins | Native plugin | 64-bit only | [Use on sins](/en/io/sins) |
 | segatools | `aimeio` DLL | 64-bit or 32-bit | [Use on segatools](/en/io/segatools) |
 | TAL (Taiko no Tatsujin) | Card reader DLL | 64-bit | [Bandai Namco](/en/game-setting/bandai-namco/) |
 
-[srs](https://github.com/nerimoe/srs) is an alternative to segatools. Use one or the other.
+[sins](https://github.com/nerimoe/sins) is an alternative to segatools. Use one or the other.
 
 ## Download
 
@@ -41,26 +41,26 @@ On segatools:
 | Automatic updates | |
 | Cabinet monitor | |
 
-On srs, cards that arrive over the network are placed on the card reader that srs emulates.
+On sins, cards that arrive over the network are placed on the card reader that sins emulates.
 
 HINATA IO does not check for a minimum card reader firmware version.
 
 ## Features by Host
 
-| Feature | srs | segatools | TAL |
+| Feature | sins | segatools | TAL |
 | :--- | :--- | :--- | :--- |
 | Reading cards over USB | ✓ | ✓ | ✓ |
 | Wireless swipe | ✓ | ✓ | ✓ |
-| Card number files and the scan key | Provided by srs | ✓ | ✗ |
-| Chaining other IO DLLs | Provided by srs | ✓ (`dllMux`) | ✗ |
-| Updating `hinata.dll` | Provided by srs | ✓ (`autoUpdate`) | ✓ (`autoUpdate`) |
+| Card number files and the scan key | Provided by sins | ✓ | ✗ |
+| Chaining other IO DLLs | Provided by sins | ✓ (`dllMux`) | ✗ |
+| Updating `hinata.dll` | Provided by sins | ✓ (`autoUpdate`) | ✓ (`autoUpdate`) |
 | Showing the game's lights on the reader | ✓ | ✓ | ✗ |
 | China T-Union cards | ✓ | ✓ | ✓ |
 | Reporting cards | ✓ | ✓ | ✓ |
 | Cabinet monitor | ✓ | ✓ | ✗ |
 | Hot-plugging and multiple readers | ✓ | ✓ | ✓ |
-| Where the settings are | `[hinata]` in `srs.toml` | `hinata.ini` or `segatools.ini` | `hinata.ini` |
+| Where the settings are | `[hinata]` in `sins.toml` | `hinata.ini` or `segatools.ini` | `hinata.ini` |
 
-"✓" means available, "✗" means not available, and "Provided by srs" means that srs has this feature itself.
+"✓" means available, "✗" means not available, and "Provided by sins" means that sins has this feature itself.
 
 The cabinet monitor reads amdaemon's `sysfile.dat`. It does not start for games without this file, such as Taiko no Tatsujin.

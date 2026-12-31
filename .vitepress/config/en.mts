@@ -49,7 +49,7 @@ export const en = defineConfig({
             text: 'SEGA',
             collapsed: false,
             items: [
-              { text: 'srs + HINATA IO', link: '/en/io/srs' },
+              { text: 'sins + HINATA IO', link: '/en/io/sins' },
               { text: 'segatools + HINATA IO', link: '/en/io/segatools' },
               { text: 'Serial Mode', link: '/en/game-setting/sega/manual/serial/' },
               { text: 'Change the Game\'s Port Number', link: '/en/game-setting/sega/manual/serial/com_port' },

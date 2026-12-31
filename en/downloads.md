@@ -43,7 +43,7 @@ HINATA Go is a cross-platform NFC card tool for viewing and managing cards, writ
 
 ## HINATA IO
 
-HINATA IO is `hinata.dll` for the game PC. The same file is a plugin for srs, an `aimeio` DLL for segatools, and can be loaded by TAL for Taiko no Tatsujin. For how to use it, see the [HINATA IO overview](/en/io/). For Taiko no Tatsujin, see the [Bandai Namco game configuration guide](/en/game-setting/bandai-namco/) for where to put it and how to configure it.
+HINATA IO is `hinata.dll` for the game PC. The same file is a plugin for sins, an `aimeio` DLL for segatools, and can be loaded by TAL for Taiko no Tatsujin. For how to use it, see the [HINATA IO overview](/en/io/). For Taiko no Tatsujin, see the [Bandai Namco game configuration guide](/en/game-setting/bandai-namco/) for where to put it and how to configure it.
 
 <Links
   :grid="2"

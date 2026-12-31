@@ -4,7 +4,7 @@ HINATA Go can send cards to games. Add an instance for the game first, then send
 
 | Instance type | Used for | Connection |
 | :--- | :--- | :--- |
-| HINATA IO | SEGA games and Taiko no Tatsujin on srs, segatools, or TAL | Through a relay |
+| HINATA IO | SEGA games and Taiko no Tatsujin on sins, segatools, or TAL | Through a relay |
 | SpiceAPI | KONAMI games on spicetools | Direct, over TCP or WebSocket |
 
 ## HINATA IO

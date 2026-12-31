@@ -4,7 +4,7 @@ HINATA Go 可以把卡片发送到游戏。先为游戏添加一个实例（Inst
 
 | 实例类型 | 用于 | 连接方式 |
 | :--- | :--- | :--- |
-| HINATA IO | srs、segatools、TAL 上的 SEGA 游戏与《太鼓之达人》 | 经中继 |
+| HINATA IO | sins、segatools、TAL 上的 SEGA 游戏与《太鼓之达人》 | 经中继 |
 | SpiceAPI | spicetools 上的 KONAMI 游戏 | 直接连接，TCP 或 WebSocket |
 
 ## HINATA IO

@@ -1,9 +1,9 @@
 # Connecting to the Game via Official SEGA Serial Protocol
 
-In serial mode, the game talks directly to the HINATA card reader over the official SEGA serial protocol, just as it does with an official card reader. This is a feature of the card reader itself and does not depend on srs, segatools, or HINATA IO.
+In serial mode, the game talks directly to the HINATA card reader over the official SEGA serial protocol, just as it does with an official card reader. This is a feature of the card reader itself and does not depend on sins, segatools, or HINATA IO.
 
 ::: tip Note
-srs and segatools emulate a card reader by default. In serial mode, turn it off so that the game can access the real card reader.
+sins and segatools emulate a card reader by default. In serial mode, turn it off so that the game can access the real card reader.
 
 If the game then fails to connect to the card reader (for example, due to incorrect port number configuration), the game will directly disconnect from the network.
 Please restart the game after confirming the configuration is correct.
@@ -76,7 +76,7 @@ After entering the game, it should display a **green globe icon**. Otherwise, pl
 
 1. Turn off the emulated card reader.
 
-   On srs, open `srs.toml` and set `nfc` in `[devices]` to `false`:
+   On sins, open `sins.toml` and set `nfc` in `[devices]` to `false`:
 
    ```toml
    [devices]

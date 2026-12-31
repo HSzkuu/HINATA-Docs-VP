@@ -29,11 +29,11 @@ Solutions:
 - Use a different server  
 - Or use **HINATA IO** (see [Use on segatools](/en/io/segatools)). **SDHD 2.55 (CHUNITHM Mate Plus)** players should stay on serial mode for now, as HINATA IO on segatools may fail to scan `Amusement IC` cards, see the [notice](/en/notice)
 
-With HINATA IO on [srs](/en/io/srs), the game also asks the server for the card number, so the result depends on the server as well.
+With HINATA IO on [sins](/en/io/sins), the game also asks the server for the card number, so the result depends on the server as well.
 
 ### Q: The game could connect to the network before I used the card reader, but not after.
 **A:**  
-In serial mode, with the emulated card reader of srs or segatools turned off, the game disconnects from the network if it does not find a real card reader.  
+In serial mode, with the emulated card reader of sins or segatools turned off, the game disconnects from the network if it does not find a real card reader.  
 Check that the card reader is connected, and that the port, mode, and other settings are correct.
 
 ### Q: My card is not accepted.
@@ -82,9 +82,9 @@ If your card is not accepted with **HINATA IO**, see:
 [Use HINATA IO on segatools](/en/io/segatools)
 :::
 
-### Q: The card reader does not respond on srs.
+### Q: The card reader does not respond on sins.
 **A:**  
-Look at the log of srs first. If it says that `hinata.dll` was not loaded, its version does not match srs, see [Matching Versions](/en/io/srs#matching-versions).
+Look at the log of sins first. If it says that `hinata.dll` was not loaded, its version does not match sins, see [Matching Versions](/en/io/sins#matching-versions).
 
 ## Wireless Swipe
 
