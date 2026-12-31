@@ -1,6 +1,6 @@
 # Use on sins
 
-This page explains how to install HINATA IO in [sins](https://github.com/nerimoe/sins) and which settings it has there. sins takes the place of segatools, and HINATA IO is a native plugin of it.
+This page explains how to install HINATA IO in [sins](https://github.com/nerimoe/sins) and which settings it has there. sins takes the place of segatools, and HINATA IO is a native plugin of it. For how the two differ, see [sins or segatools](/en/game-setting/#sins-or-segatools).
 
 ## Requirements
 
